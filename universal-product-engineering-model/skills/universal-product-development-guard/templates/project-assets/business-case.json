@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "case_id": "BC-2026-001",
+  "product_name": "replace-with-product-name",
+  "customer_segment": "describe-specific-customer-segment",
+  "problem_statement": "describe-the-observed-customer-problem",
+  "evidence": [],
+  "alternatives": [],
+  "value_hypotheses": [],
+  "business_model": {"type": "subscription", "revenue_per_unit": 0, "variable_cost_per_unit": 0, "fixed_cost_per_period": 0},
+  "pilot": {"success_metrics": [], "stop_conditions": []},
+  "decision": {"status": "defer", "rationale": "not-yet-assessed", "owner": "", "approval_reference": ""}
+}

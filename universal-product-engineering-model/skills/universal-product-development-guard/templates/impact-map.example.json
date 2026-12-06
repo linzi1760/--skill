@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "ignored_paths": ["docs/**", "**/*.md", ".product-assets/**", "artifacts/**"],
+  "nodes": [
+    {"id": "shared-button", "paths": ["src/components/button/**"], "depends_on": [], "regression_tests": ["component:button"]},
+    {"id": "data-source-page", "paths": ["src/features/data-source/**"], "depends_on": ["shared-button"], "regression_tests": ["e2e:data-source-create", "e2e:data-source-search"]},
+    {"id": "report-page", "paths": ["src/features/reports/**"], "depends_on": ["shared-button"], "regression_tests": ["e2e:report-filter"]}
+  ]
+}

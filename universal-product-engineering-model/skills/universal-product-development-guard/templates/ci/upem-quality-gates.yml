@@ -15,17 +15,42 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Set base ref
+        id: base
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            echo "ref=${{ github.event.pull_request.base.sha }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "ref=${{ github.event.before }}" >> "$GITHUB_OUTPUT"
+          fi
       - name: Validate UI copy manifest
+        if: ${{ hashFiles('.product-assets/ui-copy-manifest.json') != '' }}
         run: python .agents/skills/universal-product-development-guard/scripts/ui_copy_gate.py validate-manifest --manifest .product-assets/ui-copy-manifest.json
       - name: Check changed UI copy
-        env:
-          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: python .agents/skills/universal-product-development-guard/scripts/ui_copy_gate.py check --base "$BASE_REF" --manifest .product-assets/ui-copy-manifest.json
-      - name: Check change scope
+        if: ${{ hashFiles('.product-assets/ui-copy-manifest.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/ui_copy_gate.py check --base "${{ steps.base.outputs.ref }}" --manifest .product-assets/ui-copy-manifest.json
+      - name: Check image-first UI design when policy is configured
+        if: ${{ hashFiles('.product-assets/ui-design-policy.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/check_ui_design.py --manifest .product-assets/ui-design-manifest.json --policy .product-assets/ui-design-policy.json --base "${{ steps.base.outputs.ref }}" --root . --phase implement
+      - name: Check change scope when configured
         if: ${{ hashFiles('.product-assets/change-scope.json') != '' }}
-        env:
-          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: python .agents/skills/universal-product-development-guard/scripts/change_scope_gate.py --base "$BASE_REF" --scope .product-assets/change-scope.json
-      - name: Check release evidence (when provided)
+        run: python .agents/skills/universal-product-development-guard/scripts/change_scope_gate.py --base "${{ steps.base.outputs.ref }}" --scope .product-assets/change-scope.json
+      - name: Analyze change impact when configured
+        if: ${{ hashFiles('.product-assets/impact-map.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/change_impact_gate.py --base "${{ steps.base.outputs.ref }}" --map .product-assets/impact-map.json --strict-unmapped --report artifacts/change-impact.json
+      - name: Require mapped regression results when configured
+        if: ${{ hashFiles('.product-assets/impact-map.json') != '' && hashFiles('.product-assets/regression-results.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/change_impact_gate.py --base "${{ steps.base.outputs.ref }}" --map .product-assets/impact-map.json --results .product-assets/regression-results.json --require-results --strict-unmapped
+      - name: Validate business case when configured
+        if: ${{ hashFiles('.product-assets/business-case.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/business_validation_gate.py --manifest .product-assets/business-case.json --phase draft
+      - name: Validate architecture decision when configured
+        if: ${{ hashFiles('.product-assets/architecture-decision.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/architecture_decision_gate.py --adr .product-assets/architecture-decision.json --phase draft
+      - name: Validate release evidence structure when configured
         if: ${{ hashFiles('.product-assets/release-evidence.json') != '' }}
         run: python .agents/skills/universal-product-development-guard/scripts/release_evidence_gate.py --manifest .product-assets/release-evidence.json
+      - name: Verify local release evidence and artifact when configured
+        if: ${{ hashFiles('.product-assets/release-evidence.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/verify_release_evidence.py --manifest .product-assets/release-evidence.json --root .

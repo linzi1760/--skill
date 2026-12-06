@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "adr_id": "ADR-2026-001",
+  "title": "Identity and application architecture",
+  "scope": "which-product-or-capability-this-decision-covers",
+  "context": "actual-user-and-system-context",
+  "constraints": ["existing-team-skills", "deployment-environment", "budget"],
+  "quality_attributes": ["security", "availability", "maintainability", "performance"],
+  "options": [
+    {"id": "modular-monolith", "summary": "single deployable with explicit modules"},
+    {"id": "microservices", "summary": "independently deployable services"}
+  ],
+  "selected_option_id": "modular-monolith",
+  "rationale": "why-this-option-fits-current-scale-and-constraints",
+  "tradeoffs": ["state-the-costs-and-limitations"],
+  "security": {
+    "identity_strategy": "app_local_or_oidc_sso_or_saml_or_external_idp",
+    "identity_provider": "if-using-federated-identity-state-provider-or-selection-plan",
+    "authorization": "resource-and-operation-permissions",
+    "secrets": "secret-storage-and-rotation",
+    "audit": "security-and-administrative-events"
+  },
+  "operations": {"deployment": "deployment-model", "observability": "logs-metrics-traces", "backup_recovery": "backup-and-restore-plan"},
+  "data": {"database": "selected-database", "consistency": "transaction-and-concurrency-model"},
+  "migration": {"steps": ["migration-step"], "rollback": ["rollback-step"]},
+  "evidence": [{"source_ref": "official-documentation-or-project-test", "finding": "what-this-evidence-supports"}],
+  "status": "proposed",
+  "accepted_by": "",
+  "approval_reference": ""
+}
