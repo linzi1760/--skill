@@ -38,8 +38,7 @@ jobs:
           TAG: ${{ steps.release.outputs.tag }}
         run: |
           archive="Universal-Product-Engineering-Model-${TAG}.zip"
-          zip -qr "$archive" universal-product-engineering-model \\
-            -x '*/__pycache__/*' '*.pyc' '*/.DS_Store'
+          zip -qr "$archive" universal-product-engineering-model -x '*/__pycache__/*' '*.pyc' '*/.DS_Store'
           sha256sum "$archive" > "$archive.sha256"
           echo "archive=$archive" >> "$GITHUB_ENV"
 
