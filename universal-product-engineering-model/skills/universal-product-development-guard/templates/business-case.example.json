@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "case_id": "BC-2026-001",
+  "product_name": "replace-with-product-name",
+  "customer_segment": "describe-specific-customer-segment",
+  "problem_statement": "describe-the-observed-customer-problem",
+  "evidence": [
+    {"source_ref": "interview-or-public-source-reference", "observation": "what-was-observed", "date": "YYYY-MM-DD"}
+  ],
+  "alternatives": ["manual-process", "existing-product", "do-nothing"],
+  "value_hypotheses": [
+    {"metric": "hours_saved_per_period", "baseline": 10, "target": 4, "validation_method": "measure-a-real-pilot"}
+  ],
+  "business_model": {
+    "type": "subscription",
+    "revenue_per_unit": 100,
+    "variable_cost_per_unit": 20,
+    "fixed_cost_per_period": 800
+  },
+  "pilot": {"success_metrics": ["define-measurable-success"], "stop_conditions": ["define-when-to-stop"]},
+  "decision": {"status": "pilot", "rationale": "explain-why", "owner": "product-owner", "approval_reference": "decision-record"}
+}

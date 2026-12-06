@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "ui_paths": ["src/*.tsx", "src/**/*.tsx", "src/**/*.jsx", "src/**/*.vue", "src/**/*.svelte", "app/**/*.tsx", "pages/**/*.vue", "templates/**/*.html"],
+  "design_manifest": ".product-assets/ui-design-manifest.json"
+}

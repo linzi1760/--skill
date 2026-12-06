@@ -1,6 +1,6 @@
 ---
 name: universal-product-development-guard
-description: Apply the Universal Product Engineering Model V1.4 as practical constraints when assessing, designing, implementing, modifying, reviewing, testing, or delivering software products. Use for new products, feature work, bug fixes, refactors, UI changes, backend/API/database work, and release reviews. Select only relevant modules; preserve project baselines; verify real behavior and evidence.
+description: Apply UPEM V1.4 and the Universal Product Development Guard V1.1 when assessing, designing, implementing, modifying, reviewing, testing, or delivering software. Use for business validation, new products, UI design, feature work, bug fixes, architecture decisions, backend/API/database work, change-impact analysis, and release reviews. For substantial UI work, create and approve a design image before implementation. Select relevant engines, preserve baselines, and verify real behavior and evidence.
 ---
 
 # Universal Product Development Guard
@@ -167,3 +167,49 @@ When a defect or repeated user correction is confirmed:
 5. Apply it to the next relevant task and measure whether the same defect recurs.
 
 Do not add a new permanent rule for every one-off symptom. Generalize only when the mechanism is reusable and the rule does not over-constrain unrelated product types.
+
+
+## 11. Image-first UI design is the default for substantial visual work
+
+For a new page, homepage, major redesign, navigation/layout change, game scene, or other substantial UI work, do not start by writing page code. First create a reviewable design image, then translate it into an implementation specification, obtain user approval, and only then implement.
+
+Required sequence:
+
+1. Identify the user task, target device, affected route, and regions that must remain unchanged.
+2. For an existing page, capture the actual current page at a known route, state, locale, data set, viewport, and source revision.
+3. Use an available image-generation or design tool to create the proposed screen image. If image generation is unavailable, create an editable SVG/HTML wireframe or use a design tool; never claim an image was generated when it was not.
+4. Show the design image to the user. For substantial changes, wait for approval unless the user explicitly pre-authorized implementation from the proposed design.
+5. Convert the image into explicit layout zones, typography/color/spacing tokens, components, exact copy source, interactions, states, responsive rules, and accessibility requirements. Generated image text may be inaccurate; exact UI copy must come from the text specification, not guessed from pixels.
+6. Implement with real components and behavior. Do not use a flat screenshot as a substitute for a functional UI.
+7. Capture the implemented page under the same route/state/data/locale/viewport and compare it with the approved design. Test interactions separately.
+8. Save the design image, SHA-256, approval reference, implementation specification, and acceptance screenshots under `docs/design/<design-id>/`; register them with `templates/ui-design-manifest.example.json`.
+
+Do not force a full design-image workflow onto pure backend/API/database tasks or tiny visual bug fixes that do not change layout or hierarchy. Record a reasoned exemption for those cases. If the user explicitly asks to skip the design image, record that one-time instruction; do not silently turn it into a permanent project rule.
+
+Use `references/image-first-ui-design.md` and run:
+
+```bash
+python scripts/check_ui_design.py --manifest .product-assets/ui-design-manifest.json --phase implement
+```
+
+For CI, configure `.product-assets/ui-design-policy.json` and pass `--policy` plus the PR base ref. UI source changes without an approved design manifest must be blocked; backend-only changes should not be forced through this gate.
+
+## 12. Use the five engines according to task type
+
+- **UI Quality Engine:** UI copy governance, approved design image, real-page screenshots, state/viewport comparisons.
+- **Change Impact Engine:** map changed files to direct and transitive dependent modules, then require the mapped regression tests.
+- **Business Validation Engine:** validate evidence, alternatives, value hypotheses, unit economics, pilot success metrics, and stop conditions.
+- **Architecture Decision Engine:** record options, quality attributes, tradeoffs, identity/SSO, data, operations, migration, and rollback before accepting consequential architecture choices.
+- **Evidence & Release Engine:** verify local evidence files and actual artifact hashes; external URLs are references, not automatically verified evidence.
+
+Commands:
+
+```bash
+python scripts/change_impact_gate.py --base origin/main --map .product-assets/impact-map.json --strict-unmapped --report artifacts/change-impact.json
+python scripts/business_validation_gate.py --manifest .product-assets/business-case.json --phase decision
+python scripts/architecture_decision_gate.py --adr .product-assets/architecture-decision.json --phase accepted
+python scripts/verify_release_evidence.py --manifest .product-assets/release-evidence.json --root .
+node scripts/capture_ui_review.mjs http://localhost:3000/route artifacts/ui-review 1440 900
+```
+
+Read the matching file in `references/` before enabling an engine. These tools validate declared structures and evidence boundaries; they do not independently prove commercial truth, architecture optimality, complete dependency discovery, visual quality, or business acceptance.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "design_id": "DS-2026-001",
+  "product": "replace-with-product-name",
+  "design_mode": "image_first",
+  "change_scope": {
+    "routes": ["/workspace"],
+    "changed_regions": ["main-content", "right-drawer"],
+    "preserve_regions": ["top-navigation", "left-sidebar"]
+  },
+  "reference": {
+    "path": "docs/design/DS-2026-001/approved-screen.png",
+    "sha256": "replace-with-64-character-sha256",
+    "status": "approved",
+    "approved_by": "user",
+    "approval_reference": "user-confirmed-design-in-conversation"
+  },
+  "implementation_spec": {
+    "layout_zones": ["fixed-header", "collapsible-sidebar", "scrollable-main", "right-drawer"],
+    "components": ["navigation", "data-table", "drawer"],
+    "interactions": ["sidebar-collapse", "row-select", "drawer-open-close"],
+    "states": ["default", "loading", "empty", "error", "selected"],
+    "responsive_rules": ["sidebar-collapses-below-product-breakpoint", "table-keeps-primary-columns-accessible"],
+    "typography": {"font-family": "project-token", "scale": "project-defined"},
+    "colors": {"theme": "existing-approved-product-theme"},
+    "spacing": {"scale": "project-defined"},
+    "accessibility": ["keyboard-navigation", "accessible-names", "contrast-verified"],
+    "exact_copy_source": "existing-i18n-catalog"
+  },
+  "viewports": [
+    {"name": "desktop", "width": 1440, "height": 900},
+    {"name": "compact", "width": 1024, "height": 768}
+  ],
+  "acceptance": {
+    "route_states": [
+      {"route": "/workspace", "state": "default"},
+      {"route": "/workspace", "state": "drawer-open"}
+    ],
+    "screenshots": [],
+    "visual_review": "pending",
+    "interaction_review": "pending",
+    "reviewed_by": "",
+    "review_evidence": ""
+  }
+}

@@ -41,5 +41,14 @@ jobs:
       - name: Check public release scope and links
         run: python universal-product-engineering-model/scripts/check_public_release.py
 
+      - name: Compile Skill Python scripts
+        run: python -m py_compile universal-product-engineering-model/skills/universal-product-development-guard/scripts/*.py
+
+      - name: Check browser capture script syntax
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check universal-product-engineering-model/skills/universal-product-development-guard/scripts/capture_ui_review.mjs
+
       - name: Check whitespace errors
         run: git diff --check

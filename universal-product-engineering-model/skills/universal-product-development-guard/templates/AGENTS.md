@@ -22,3 +22,21 @@ This repository uses `universal-product-development-guard`.
 - Protected business rules and behaviors: fill in.
 - UI copy manifest: `.product-assets/ui-copy-manifest.json`.
 - Change scope: `.product-assets/change-scope.json` for non-trivial changes.
+
+
+## Image-first UI design
+
+- New pages and substantial UI redesigns must produce a reviewable design image before implementation.
+- For existing pages, capture the current page and identify changed versus preserved regions.
+- Translate the approved image into layout, component, interaction, state, copy, responsive, and accessibility specifications.
+- Do not implement a substantial visual change from an unapproved draft unless the user explicitly pre-authorized it.
+- Use real components; never use a flat screenshot as a substitute for functional UI.
+- Small visual bug fixes and non-visual tasks may use a documented exemption.
+- Run the UI design gate when configured; compare the implemented page with the approved image at the same route, state, locale, data, and viewport.
+
+## Additional engine rules
+
+- Use the Business Validation Engine for new product or major product-direction decisions; do not force market analysis onto small bug fixes.
+- Use the Change Impact Engine for shared component, API, state, schema, or cross-module changes; maintain the dependency map and execute required regression tests.
+- Use the Architecture Decision Engine for consequential backend, identity/SSO, data, messaging, workflow, and deployment choices.
+- Before release, verify local evidence files and the actual artifact hash. Do not treat an evidence manifest as proof by itself.

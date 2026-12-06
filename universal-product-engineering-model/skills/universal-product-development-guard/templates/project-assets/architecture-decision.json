@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "adr_id": "ADR-2026-001",
+  "title": "replace-with-decision-title",
+  "scope": "which-product-or-capability-this-decision-covers",
+  "context": "actual-user-and-system-context",
+  "constraints": [],
+  "quality_attributes": [],
+  "options": [],
+  "selected_option_id": "",
+  "rationale": "",
+  "tradeoffs": [],
+  "security": {"identity_strategy": "app_local", "authorization": "", "secrets": "", "audit": ""},
+  "operations": {"deployment": "", "observability": "", "backup_recovery": ""},
+  "data": {"database": "", "consistency": ""},
+  "migration": {"steps": [], "rollback": []},
+  "evidence": [],
+  "status": "proposed",
+  "accepted_by": "",
+  "approval_reference": ""
+}
