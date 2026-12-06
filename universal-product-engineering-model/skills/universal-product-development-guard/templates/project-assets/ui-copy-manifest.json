@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "project": "replace-with-project-name",
+  "policy": {
+    "require_registered_additions": true,
+    "block_unregistered_candidates": true,
+    "block_deletion_of_mandatory_copy": true,
+    "explanatory_copy_requires_justification": true
+  },
+  "entries": [
+    {
+      "id": "COPY-001",
+      "text": "数据源名称",
+      "surface": "数据源管理 / 新增表单",
+      "paths": ["src/features/data-source/**"],
+      "category": "field_label",
+      "purpose": "让用户识别当前输入字段",
+      "evidence": "REQ-012：数据源新增需求；或对应用户确认记录",
+      "approved_by": "product-owner",
+      "approval_reference": "REQ-012",
+      "status": "approved",
+      "protection": "mandatory"
+    },
+    {
+      "id": "COPY-002",
+      "text": "连接失败，请检查地址和凭据后重试。",
+      "surface": "数据源管理 / 连接测试结果",
+      "paths": ["src/features/data-source/**"],
+      "category": "error",
+      "purpose": "说明连接测试失败及可采取的恢复动作",
+      "evidence": "连接测试失败状态与产品错误处理要求",
+      "approved_by": "product-owner",
+      "approval_reference": "REQ-018",
+      "display_condition": "连接测试返回可恢复失败",
+      "status": "approved",
+      "protection": "mandatory"
+    },
+    {
+      "id": "COPY-003",
+      "text": "支持按名称、类型和状态筛选数据源。",
+      "surface": "数据源管理 / 页面顶部",
+      "paths": ["src/features/data-source/**"],
+      "category": "description",
+      "purpose": "解释页面提供的筛选能力",
+      "necessity_reason": "经目标用户测试，首次使用者无法发现折叠筛选区，导致关键筛选任务失败；仅在首次引导中显示一次",
+      "display_condition": "首次进入且用户尚未使用筛选功能时显示，可关闭",
+      "risk_if_removed": "首次使用者无法发现筛选入口；有可用性测试记录支持此结论",
+      "evidence": "USABILITY-TEST-004，任务3失败记录",
+      "approved_by": "product-owner",
+      "approval_reference": "DEC-UI-007",
+      "status": "approved",
+      "protection": "normal"
+    }
+  ],
+  "approved_removals": [],
+  "exemptions": []
+}

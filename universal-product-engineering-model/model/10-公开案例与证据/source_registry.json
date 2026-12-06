@@ -1,0 +1,42 @@
+{
+  "version": "1.0-public",
+  "scope": "Only publicly accessible GitHub issue/PR evidence is included. Private conversations, private project files, and third-party sample screenshots are excluded.",
+  "sources": {
+    "SRC-08": {
+      "title": "小院开满花原生UI控件误触修复",
+      "project": "小院开满花",
+      "date": "2026-11-05",
+      "source": "GitHub PR #66",
+      "locator": "https://github.com/linzi1760/OPC/pull/66；候选提交 `93d8b30ea9f80a8dec6976d16d051206241e8860`；基线 PR64 commit `dd979ea8dcab13bab87a8dbdf166e6f093550162`。",
+      "quote": "PR记录：控件在重绘中被移除、禁用、移位或被上层控件覆盖时，抬手不应执行旧动作；新增41项测试，候选41/41通过；4种视口×正常/按下共8组离屏像素对照零差异。",
+      "proves": "特定源码版本的控件手势失效问题及专项回归结果；测试覆盖明确的按钮状态和视口。",
+      "does_not_prove": "PR仍为Draft、未合并；浏览器导航被 `ERR_BLOCKED_BY_ADMINISTRATOR` 阻断，未取得浏览器截图；完整游戏UI、设备和生产环境未验证。41/41不能表述为整个游戏验收通过。",
+      "evidence_type": "GitHub PR、固定提交、测试代码及报告。",
+      "url": "https://github.com/linzi1760/OPC/pull/66"
+    },
+    "SRC-09": {
+      "title": "小院开满花需求追踪与80项验收状态",
+      "project": "小院开满花",
+      "date": "2026-12-05",
+      "source": "《小院开满花_需求追踪与逐项验收.md》及 GitHub PR #68。",
+      "locator": "文件创建时间 2026-12-05 07:19:52 UTC；文件第1–10行说明基线、范围和结果口径；第136–142行包含证据索引 R1–R5；GitHub PR https://github.com/linzi1760/OPC/pull/68，当前状态 Open / Draft / 未合并，head `a3a4afc19d48ffe0c94abc0bd561fe0102543210`。",
+      "quote": "80项用例结果为：模拟通过28、部分通过31、待实测10、阻塞7、待定/暂停4。文档明确说明未获得正式 AppID 构建、手机扫码、真实玩家存档或发布放行；模拟通过不能当作真机通过。",
+      "proves": "真实项目中需求追踪、测试状态分类、版本证据和未验证边界的记录方式。",
+      "does_not_prove": "不证明整个产品已上线或全部需求通过。PR #68 当前为 Draft、未合并；离屏绘制和模拟业务链不等于真实设备体验。",
+      "evidence_type": "项目验收文件 + GitHub PR + 测试范围及结果记录。",
+      "url": "https://github.com/linzi1760/OPC/pull/68"
+    },
+    "SRC-10": {
+      "title": "小院开满花双页存档丢失更新",
+      "project": "小院开满花",
+      "date": "2026-10-16 至 2026-10-17",
+      "source": "GitHub Issue #27：STORAGE-RACE-01",
+      "locator": "https://github.com/linzi1760/OPC/issues/27；创建于 2026-10-16 16:45:50 UTC，2026-10-17 更新。",
+      "quote": "Issue记录的 S04 时序：A读取旧 revision 1；B完成购买并保存 revision 2；A随后用旧快照写入 revision 2，覆盖B已提交的购买。Issue明确说明这是受控合成夹具复现，不证明真实双页发生频率。",
+      "proves": "双页交错写入可产生 Lost Update；仅依赖 storage 事件不能恢复被覆盖数据；需要串行事务边界或可靠互斥。",
+      "does_not_prove": "不证明真实玩家账户发生过损失，也不证明发生了重复扣款；Issue当时仍为 Open。",
+      "evidence_type": "GitHub Issue、可复现时序和测试证据。",
+      "url": "https://github.com/linzi1760/OPC/issues/27"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Replace these placeholders with real GitHub teams/users before enabling.
+# These files control whether AI-added UI copy and release claims are accepted.
+/.product-assets/ui-copy-manifest.json @YOUR_ORG/product-owners
+/.product-assets/change-scope.json @YOUR_ORG/maintainers
+/.product-assets/release-evidence.json @YOUR_ORG/release-owners

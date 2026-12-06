@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "release_id": "REL-2026-001",
+  "source_commit": "REPLACE_WITH_FULL_COMMIT_SHA",
+  "tested_commit": "REPLACE_WITH_FULL_COMMIT_SHA",
+  "artifact_sha256": "REPLACE_WITH_SHA256_OR_EXPLAIN_NOT_AVAILABLE",
+  "checks": {
+    "unit": {"status": "passed", "evidence": "reports/unit.xml"},
+    "integration": {"status": "not_run", "reason": "尚未执行"},
+    "browser": {"status": "not_run", "reason": "尚未执行"},
+    "device": {"status": "not_applicable", "reason": "本产品无设备端"},
+    "security": {"status": "not_run", "reason": "尚未执行"},
+    "business_acceptance": {"status": "not_run", "reason": "尚未进行真实用户验证"}
+  },
+  "known_limitations": ["填写已知限制"],
+  "delivery_entrypoint": "填写实际入口或文件路径",
+  "release_claim": "candidate"
+}

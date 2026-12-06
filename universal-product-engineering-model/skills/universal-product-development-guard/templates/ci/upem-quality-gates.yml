@@ -1,0 +1,31 @@
+name: UPEM quality gates
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  upem-guards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate UI copy manifest
+        run: python .agents/skills/universal-product-development-guard/scripts/ui_copy_gate.py validate-manifest --manifest .product-assets/ui-copy-manifest.json
+      - name: Check changed UI copy
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python .agents/skills/universal-product-development-guard/scripts/ui_copy_gate.py check --base "$BASE_REF" --manifest .product-assets/ui-copy-manifest.json
+      - name: Check change scope
+        if: ${{ hashFiles('.product-assets/change-scope.json') != '' }}
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python .agents/skills/universal-product-development-guard/scripts/change_scope_gate.py --base "$BASE_REF" --scope .product-assets/change-scope.json
+      - name: Check release evidence (when provided)
+        if: ${{ hashFiles('.product-assets/release-evidence.json') != '' }}
+        run: python .agents/skills/universal-product-development-guard/scripts/release_evidence_gate.py --manifest .product-assets/release-evidence.json
