@@ -57,4 +57,3 @@ jobs:
           RELEASE_BRANCH: ${{ github.event.ref }}
         run: |
           gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$RELEASE_BRANCH"
-          gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/release-assets/upem-v1.0.0" || true
