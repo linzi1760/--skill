@@ -13,3 +13,15 @@
 ## 验证边界
 
 上述测试证明当前覆盖的脚本行为符合预期，不证明所有 UI 文案、所有依赖关系或所有商业/架构事实均能被自动识别。真实项目接入、CI云端运行、用户设计确认和长期返工率改善仍需在目标项目中验证。
+
+
+## GitHub 云端发布验证
+
+- GitHub Actions：UPEM Quality Gates，运行 #<https://github.com/linzi1760/--skill/actions/runs/47632991100>，成功。
+- 模型测试：11项通过。
+- Skill 与安装器测试：57项通过（包含 V1.1 新增的设计图、变更影响、商业验证、架构决策及证据完整性测试）。
+- Python 脚本编译、Playwright 截图脚本语法、公开发行范围检查及 `git diff --check` 均通过。
+- GitHub Release：[`v1.1.0`](https://github.com/linzi1760/--skill/releases/tag/v1.1.0) 已发布。
+- 独立 ZIP 及 SHA-256 文件上传成功；打包工作流：[Package UPEM Release Asset #5](https://github.com/linzi1760/--skill/actions/runs/47633168942)。
+
+仍未验证：在真实用户项目中长期运行后的同类缺陷复发率、实际浏览器视觉评审质量，以及各类 Agent 客户端版本的长期兼容性。
