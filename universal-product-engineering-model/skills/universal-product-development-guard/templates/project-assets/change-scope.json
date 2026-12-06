@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "change_id": "CHG-2026-001",
+  "base_ref": "origin/main",
+  "allowed_paths": [
+    "src/features/data-source/**",
+    "tests/data-source/**"
+  ],
+  "forbidden_paths": [
+    "src/billing/**",
+    "src/auth/**"
+  ],
+  "approved_dependencies": [],
+  "must_preserve": [
+    "现有数据源查询、编辑和删除行为",
+    "已确认的页面配色、布局及字段顺序"
+  ],
+  "out_of_scope": [
+    "计费逻辑",
+    "登录与权限模型重构"
+  ],
+  "approval": {
+    "approved_by": "user-or-project-owner",
+    "reference": "当前任务明确授权记录"
+  }
+}

@@ -39,14 +39,14 @@ codex-longterm-collaboration-principles
 AGENTS.md                         # 总控入口，放在项目根目录
 agent-rules/                      # 场景化规则模块
 templates/                        # 常用判断模板
-commands/                         # 可选调用模板
+commands/                          # 可选调用模板
 codex-skill/                      # 可安装到 Codex 的入口型 Skill
-source/                           # 原始原则和旧版变更日志备份
+source/                            # 原始原则和旧版变更日志备份
 AGENTS_单文件版_SingleFile.md      # 可直接粘贴使用的单文件版
 README_使用说明_Usage.md           # 原始使用说明
 MANIFEST_文件清单.md               # 文件清单
-PrincipleChangeLog.md             # 当前变更日志
-VERSION                           # 版本信息
+PrincipleChangeLog.md              # 当前变更日志
+VERSION                             # 版本信息
 ```
 
 ## 推荐使用方式
@@ -108,7 +108,7 @@ AGENTS_单文件版_SingleFile.md
 - 交付收口模板：避免只写“已测试”，必须说明具体检查链路。
 - Codex Skill 入口：新增 `codex-skill/interaction-principles`，便于在本机稳定触发。
 
-
 ## 🦞 独立开源子项目
 
 - [ClawIQ Lab · 龙虾智力评测](clawiq-lab/README.md)：面向 OpenClaw、NanoClaw、ZeroClaw、PicoClaw、IronClaw 等个人 AI 智能体，提供智力测评与趣味诊断。当前 OpenClaw 可自动测试，其他智能体通过手动答卷评分；MIT 开源。
+- [Universal Product Engineering Model · 通用产品研发模型与约束 Skill](universal-product-engineering-model/README.md)：从商业价值分析、产品与业务设计到前后端实现和真实验收的通用研发模型，并提供可安装的 AI 研发约束 Skill、自动化门禁和公开案例。

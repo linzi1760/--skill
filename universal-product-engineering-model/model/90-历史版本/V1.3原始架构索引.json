@@ -1,0 +1,1113 @@
+{
+  "version": "1.3",
+  "note": "章节号重排；legacyId映射V1.2；原223个资产ID及原始注册表未改；新增规格单独登记，均非生产实现。",
+  "domains": [
+    {
+      "id": "01",
+      "title": "商业价值分析",
+      "path": "01-商业价值分析/README.md",
+      "purpose": "以可核实的需求、支付或使用价值、可达市场、全生命周期成本和风险决定是否投入。"
+    },
+    {
+      "id": "02",
+      "title": "产品与业务设计",
+      "path": "02-产品与业务设计/README.md",
+      "purpose": "回答为什么做、给谁做、做什么；输出是其他技术层的输入，而不是另一个运行服务。",
+      "legacyId": "01"
+    },
+    {
+      "id": "03",
+      "title": "前端",
+      "path": "03-前端/README.md",
+      "purpose": "将业务任务组织为用户可理解、可操作且稳定的界面。视觉服务于任务，不是先选组件再寻找功能。",
+      "legacyId": "02"
+    },
+    {
+      "id": "04",
+      "title": "后端",
+      "path": "04-后端/README.md",
+      "purpose": "将业务动作变为真实可验证的执行；明确服务、规则、任务及故障处理职责。",
+      "legacyId": "03"
+    },
+    {
+      "id": "05",
+      "title": "数据与数据库",
+      "path": "05-数据与数据库/README.md",
+      "purpose": "保证业务信息的含义、关联、完整性和生命周期；数据库只是其中一种实现。",
+      "legacyId": "04"
+    },
+    {
+      "id": "06",
+      "title": "集成与扩展",
+      "path": "06-集成与扩展/README.md",
+      "purpose": "明确系统边界之间的契约及扩展能力，避免业务逻辑绑定第三方。",
+      "legacyId": "05"
+    },
+    {
+      "id": "07",
+      "title": "安全与权限",
+      "path": "07-安全与权限/README.md",
+      "purpose": "明确谁在何种范围内能对什么对象做什么；保护数据、凭据和系统。",
+      "legacyId": "06"
+    },
+    {
+      "id": "08",
+      "title": "工程与运维",
+      "path": "08-工程与运维/README.md",
+      "purpose": "让代码、配置、构建、发布及实际交付版本具有可追溯关系。",
+      "legacyId": "07"
+    },
+    {
+      "id": "09",
+      "title": "质量与验收",
+      "path": "09-质量与验收/README.md",
+      "purpose": "独立定义成功条件，从设计、实现到真实交付持续检验，不能以文档完整或测试数量替代结果。",
+      "legacyId": "08"
+    }
+  ],
+  "modules": [
+    {
+      "id": "01.01",
+      "domain": "01",
+      "title": "用户问题与需求证据",
+      "path": "01-商业价值分析/01-用户问题与需求证据.md",
+      "assets": [],
+      "newAssets": [
+        "BV-01"
+      ],
+      "failurePatterns": [],
+      "deliverables": "用户分群、现行流程、痛点证据表、关键假设与未知项。",
+      "appliesWhen": "新立项、目标用户改变、重大功能投入；局部修复只继承已证实目标。",
+      "legacyId": null
+    },
+    {
+      "id": "01.02",
+      "domain": "01",
+      "title": "价值主张与替代方案",
+      "path": "01-商业价值分析/02-价值主张与替代方案.md",
+      "assets": [],
+      "newAssets": [
+        "BV-02"
+      ],
+      "failurePatterns": [],
+      "deliverables": "价值链图、替代方案对比、基准与目标指标、测量方法。",
+      "appliesWhen": "新产品、核心功能变化、内部工具价值论证。",
+      "legacyId": null
+    },
+    {
+      "id": "01.03",
+      "domain": "01",
+      "title": "市场机会与可达性",
+      "path": "01-商业价值分析/03-市场机会与可达性.md",
+      "assets": [],
+      "newAssets": [
+        "BV-03"
+      ],
+      "failurePatterns": [],
+      "deliverables": "目标客户画像、可达市场计算表、竞争/替代矩阵、获客路径假设。",
+      "appliesWhen": "面向外部客户、拓展市场或推出新收费产品；内部工具记录使用范围即可。",
+      "legacyId": null
+    },
+    {
+      "id": "01.04",
+      "domain": "01",
+      "title": "商业模式与收费交付",
+      "path": "01-商业价值分析/04-商业模式与收费交付.md",
+      "assets": [],
+      "newAssets": [
+        "BV-04"
+      ],
+      "failurePatterns": [],
+      "deliverables": "商业模式图、价格假设、服务边界、权益及计费口径。",
+      "appliesWhen": "外部收费或需要组织预算分摊；不盈利场景可简化为资金/资源来源。",
+      "legacyId": null
+    },
+    {
+      "id": "01.05",
+      "domain": "01",
+      "title": "全生命周期成本与单位经济",
+      "path": "01-商业价值分析/05-成本与单位经济.md",
+      "assets": [],
+      "newAssets": [
+        "BV-05"
+      ],
+      "failurePatterns": [],
+      "deliverables": "成本分解、单位经济模型、假设范围、情景与敏感性。",
+      "appliesWhen": "有研发或持续运行成本的产品；局部变更估算增量成本。",
+      "legacyId": null
+    },
+    {
+      "id": "01.06",
+      "domain": "01",
+      "title": "风险、最小实验与立项决策",
+      "path": "01-商业价值分析/06-风险实验与立项决策.md",
+      "assets": [],
+      "newAssets": [
+        "BV-06"
+      ],
+      "failurePatterns": [],
+      "deliverables": "假设-证据-实验卡、风险台账、立项/停止建议、MVP约束。",
+      "appliesWhen": "新产品、重大投资/架构变更、关键商业假设被否定时。",
+      "legacyId": null
+    },
+    {
+      "id": "01.07",
+      "domain": "01",
+      "title": "获客、采用与持续价值验证",
+      "path": "01-商业价值分析/07-获客采用与持续价值.md",
+      "assets": [],
+      "newAssets": [
+        "BV-07"
+      ],
+      "failurePatterns": [],
+      "deliverables": "价值指标树、事件字典、运营复盘模板、扩展/停止条件。",
+      "appliesWhen": "产品计划试点、发布或持续迭代；内部产品以采用和任务价值为主。",
+      "legacyId": null
+    },
+    {
+      "id": "02.01",
+      "domain": "02",
+      "title": "产品边界与功能架构",
+      "path": "02-产品与业务设计/01-产品边界与功能架构.md",
+      "legacySource": "reference-v1.1/library/01-产品与业务设计/01-产品边界与功能架构.md",
+      "assets": [
+        "ARC-02",
+        "ARC-04",
+        "PD-01",
+        "PD-02"
+      ],
+      "failurePatterns": [
+        "FP-02",
+        "FP-06"
+      ],
+      "deliverables": "产品范围、功能树、角色任务与功能映射、非目标。",
+      "appliesWhen": "所有产品；局部修复只重读受影响的业务边界。",
+      "legacyId": "01.01",
+      "newAssets": []
+    },
+    {
+      "id": "02.02",
+      "domain": "02",
+      "title": "对象、流程与角色",
+      "path": "02-产品与业务设计/02-对象、流程与角色.md",
+      "legacySource": "reference-v1.1/library/01-产品与业务设计/02-对象流程与角色.md",
+      "assets": [
+        "ARC-03",
+        "ARC-05",
+        "ARC-07",
+        "PD-03",
+        "PD-04",
+        "PD-06"
+      ],
+      "failurePatterns": [
+        "FP-02",
+        "FP-06",
+        "FP-11",
+        "FP-12"
+      ],
+      "deliverables": "对象关系图、状态转换表、角色动作表、场景—页面—状态契约。",
+      "appliesWhen": "有业务对象、多个状态、角色或使用阶段时；简单工具可简化为输入—处理—输出。",
+      "legacyId": "01.02",
+      "newAssets": []
+    },
+    {
+      "id": "02.03",
+      "domain": "02",
+      "title": "业务能力与产品装配",
+      "path": "02-产品与业务设计/03-业务能力与产品装配.md",
+      "legacySource": "reference-v1.1/library/01-产品与业务设计/03-业务能力与产品装配.md",
+      "assets": [
+        "CAP-02",
+        "CAP-08",
+        "CAP-18",
+        "PD-05"
+      ],
+      "failurePatterns": [],
+      "deliverables": "能力装配图、资产选用/适配/不适用理由、依赖性质、重要决策记录。",
+      "appliesWhen": "新产品、跨模块扩展、评估公共能力是否可复用时。",
+      "legacyId": "01.03",
+      "newAssets": []
+    },
+    {
+      "id": "02.04",
+      "domain": "02",
+      "title": "价值到功能与MVP设计",
+      "path": "02-产品与业务设计/04-价值到功能与MVP.md",
+      "assets": [],
+      "newAssets": [
+        "PD-V01"
+      ],
+      "failurePatterns": [],
+      "deliverables": "价值—需求—功能—验收追溯矩阵、MVP边界、迭代取舍。",
+      "appliesWhen": "新产品、较大功能迭代或商业验证发现新证据。",
+      "legacyId": null
+    },
+    {
+      "id": "03.01",
+      "domain": "03",
+      "title": "应用外壳与布局",
+      "path": "03-前端/01-应用外壳与布局.md",
+      "legacySource": "reference-v1.1/library/02-前端/01-应用外壳与布局.md",
+      "assets": [
+        "ARC-01",
+        "LAY-01",
+        "LAY-02",
+        "LAY-03",
+        "LAY-04",
+        "LAY-05",
+        "LAY-06",
+        "LAY-07",
+        "LAY-08",
+        "LAY-09",
+        "LAY-10",
+        "FE-L01",
+        "FE-L02"
+      ],
+      "failurePatterns": [
+        "FP-01",
+        "FP-05",
+        "FP-06"
+      ],
+      "deliverables": "页面区域图、区域尺寸/溢出契约、响应式降级与保持项。",
+      "appliesWhen": "有可见页面；复杂多区域工作台才采用独立分栏和嵌套滚动。",
+      "legacyId": "02.01",
+      "newAssets": []
+    },
+    {
+      "id": "03.02",
+      "domain": "03",
+      "title": "菜单目录与导航",
+      "path": "03-前端/02-菜单目录与导航.md",
+      "legacySource": "reference-v1.1/library/02-前端/02-菜单目录与导航.md",
+      "assets": [
+        "NAV-01",
+        "NAV-02",
+        "NAV-03",
+        "NAV-04",
+        "NAV-05",
+        "NAV-06",
+        "NAV-07",
+        "NAV-08",
+        "NAV-09",
+        "NAV-10",
+        "NAV-11",
+        "NAV-12",
+        "FE-N01"
+      ],
+      "failurePatterns": [
+        "FP-01",
+        "FP-02"
+      ],
+      "deliverables": "功能—导航映射、菜单树、导航状态表、路由注册契约。",
+      "appliesWhen": "有多个功能入口或资源层级；简单单页不强制设侧栏。",
+      "legacyId": "02.02",
+      "newAssets": []
+    },
+    {
+      "id": "03.03",
+      "domain": "03",
+      "title": "视觉设计变量与主题",
+      "path": "03-前端/03-视觉设计变量与主题.md",
+      "legacySource": "reference-v1.1/library/02-前端/03-视觉设计变量.md",
+      "assets": [
+        "FE-V01",
+        "FE-V02",
+        "UI-01",
+        "UI-02",
+        "UI-03",
+        "UI-04",
+        "UI-05",
+        "UI-06",
+        "UI-07",
+        "UI-08",
+        "UI-09",
+        "UI-10",
+        "UI-11",
+        "UI-12"
+      ],
+      "failurePatterns": [
+        "FP-04",
+        "FP-07"
+      ],
+      "deliverables": "主题变量表、语义色映射、字体/间距/尺寸/图标规则与组件状态样例。",
+      "appliesWhen": "有图形界面；既有产品优先继承已经认可的主题。",
+      "legacyId": "02.03",
+      "newAssets": []
+    },
+    {
+      "id": "03.04",
+      "domain": "03",
+      "title": "标题文案与排版",
+      "path": "03-前端/04-标题文案与排版.md",
+      "legacySource": "reference-v1.1/library/02-前端/04-标题文案与排版.md",
+      "assets": [
+        "COPY-01",
+        "COPY-02",
+        "COPY-03",
+        "COPY-04",
+        "COPY-05",
+        "COPY-06",
+        "COPY-07",
+        "COPY-08",
+        "COPY-09",
+        "COPY-10",
+        "COPY-11",
+        "COPY-12",
+        "FE-T01",
+        "FE-T02"
+      ],
+      "failurePatterns": [
+        "FP-04",
+        "FP-11"
+      ],
+      "deliverables": "产品命名与术语表、页面标题层级、按钮与状态文案、长文本/数字/时间规则。",
+      "appliesWhen": "有用户可见的标题、字段、说明、消息或输出。",
+      "legacyId": "02.04",
+      "newAssets": []
+    },
+    {
+      "id": "03.05",
+      "domain": "03",
+      "title": "页面模板与内容结构",
+      "path": "03-前端/05-页面模板与内容结构.md",
+      "legacySource": "reference-v1.1/library/02-前端/05-页面模板.md",
+      "assets": [
+        "PAT-01",
+        "PAT-02",
+        "PAT-03",
+        "PAT-04",
+        "PAT-05",
+        "PAT-06",
+        "PAT-07",
+        "PAT-08",
+        "PAT-09",
+        "PAT-10",
+        "PAT-11",
+        "PAT-12",
+        "PAT-13",
+        "PAT-14",
+        "PAT-15"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-06",
+        "FP-08"
+      ],
+      "deliverables": "页面清单、每页职责和结构图、字段/操作契约、页面间状态传递。",
+      "appliesWhen": "有重复页面模式或多使用阶段；不必为单页工具创建全部模板。",
+      "legacyId": "02.05",
+      "newAssets": []
+    },
+    {
+      "id": "03.06",
+      "domain": "03",
+      "title": "基础与业务组件",
+      "path": "03-前端/06-基础与业务组件.md",
+      "legacySource": "reference-v1.1/library/02-前端/06-基础与业务组件.md",
+      "assets": [
+        "CMP-01",
+        "CMP-02",
+        "CMP-03",
+        "CMP-04",
+        "CMP-05",
+        "CMP-06",
+        "CMP-07",
+        "CMP-08",
+        "CMP-09",
+        "CMP-10",
+        "CMP-11",
+        "CMP-12",
+        "CMP-13",
+        "CMP-14",
+        "CMP-15",
+        "CMP-16",
+        "CMP-17",
+        "CMP-18",
+        "CMP-19",
+        "CMP-20",
+        "CMP-21",
+        "CMP-22",
+        "CMP-23",
+        "CMP-24",
+        "CMP-25",
+        "CMP-26",
+        "FE-C01",
+        "FE-C02"
+      ],
+      "failurePatterns": [
+        "FP-01",
+        "FP-05",
+        "FP-08",
+        "FP-09"
+      ],
+      "deliverables": "组件目录、接口/事件/状态规格、组合示例、独立测试与使用限制。",
+      "appliesWhen": "存在重复控件或复杂交互；实际代码复用须有组件实现与测试。",
+      "legacyId": "02.06",
+      "newAssets": []
+    },
+    {
+      "id": "03.07",
+      "domain": "03",
+      "title": "交互行为与状态",
+      "path": "03-前端/07-交互行为与状态.md",
+      "legacySource": "reference-v1.1/library/02-前端/07-交互行为与状态.md",
+      "assets": [
+        "FE-I01",
+        "FE-I02",
+        "FE-I03",
+        "FE-I04",
+        "FE-I05",
+        "FE-I06",
+        "FE-I07",
+        "FE-I08",
+        "FE-I09",
+        "FE-I10",
+        "FE-I11",
+        "FE-I12",
+        "FE-I13"
+      ],
+      "failurePatterns": [
+        "FP-02",
+        "FP-03",
+        "FP-05",
+        "FP-08",
+        "FP-09",
+        "FP-10"
+      ],
+      "deliverables": "交互决策表、状态转换、组件动作契约、跨区域事件关联、异常及回归用例。",
+      "appliesWhen": "存在可操作界面、多个触发入口、浮层或编辑。",
+      "legacyId": "02.07",
+      "newAssets": []
+    },
+    {
+      "id": "03.08",
+      "domain": "03",
+      "title": "前端工程与可访问性",
+      "path": "03-前端/08-前端工程与可访问性.md",
+      "legacySource": "reference-v1.1/library/02-前端/08-前端工程与可访问性.md",
+      "assets": [
+        "FE-E01",
+        "FE-E02"
+      ],
+      "failurePatterns": [
+        "FP-01",
+        "FP-03",
+        "FP-06",
+        "FP-07"
+      ],
+      "deliverables": "前端模块边界、状态归属表、主题接入、浏览器/设备测试矩阵。",
+      "appliesWhen": "实际实现前端或评审已有前端时。",
+      "legacyId": "02.08",
+      "newAssets": []
+    },
+    {
+      "id": "04.01",
+      "domain": "04",
+      "title": "服务边界与通用 CRUD",
+      "path": "04-后端/01-服务边界与通用CRUD.md",
+      "legacySource": "reference-v1.1/library/03-后端/01-服务边界与通用CRUD.md",
+      "assets": [
+        "BE-01",
+        "BE-02"
+      ],
+      "failurePatterns": [
+        "FP-09"
+      ],
+      "deliverables": "服务边界图、命令/查询契约、输入输出及错误、完整性用例。",
+      "appliesWhen": "有业务逻辑或服务接口；单机工具可直接用模块函数。",
+      "legacyId": "03.01",
+      "newAssets": []
+    },
+    {
+      "id": "04.02",
+      "domain": "04",
+      "title": "任务执行与状态机",
+      "path": "04-后端/02-任务执行与状态机.md",
+      "legacySource": "reference-v1.1/library/03-后端/02-任务执行与状态机.md",
+      "assets": [
+        "CAP-06",
+        "CAP-07",
+        "BE-03",
+        "BE-04"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-08"
+      ],
+      "deliverables": "任务/运行模型、状态图、事件契约、取消重试规则、证据定义。",
+      "appliesWhen": "真实异步、耗时、可重试、可取消任务或执行进度。",
+      "legacyId": "03.02",
+      "newAssets": []
+    },
+    {
+      "id": "04.03",
+      "domain": "04",
+      "title": "规则、标准与策略",
+      "path": "04-后端/03-规则、标准与策略.md",
+      "legacySource": "reference-v1.1/library/03-后端/03-规则标准与策略.md",
+      "assets": [
+        "CAP-03",
+        "CAP-04",
+        "CAP-05",
+        "BE-05",
+        "BE-06"
+      ],
+      "failurePatterns": [
+        "FP-11"
+      ],
+      "deliverables": "规则表达式、字段/操作符字典、版本生效与样本测试。",
+      "appliesWhen": "规则可配置、业务计算、标准分级或规则版本需追溯。",
+      "legacyId": "03.03",
+      "newAssets": []
+    },
+    {
+      "id": "04.04",
+      "domain": "04",
+      "title": "公共服务与配置",
+      "path": "04-后端/04-公共服务与配置.md",
+      "legacySource": "reference-v1.1/library/03-后端/04-公共服务与配置.md",
+      "assets": [
+        "BE-07",
+        "BE-08",
+        "BE-09"
+      ],
+      "failurePatterns": [
+        "FP-08"
+      ],
+      "deliverables": "配置字段契约、文件格式/处理流程、通知和日志接口。",
+      "appliesWhen": "存在持久配置、导入导出、通知、字典或审计需求。",
+      "legacyId": "03.04",
+      "newAssets": []
+    },
+    {
+      "id": "04.05",
+      "domain": "04",
+      "title": "可靠性与性能",
+      "path": "04-后端/05-可靠性与性能.md",
+      "legacySource": "reference-v1.1/library/03-后端/05-可靠性与性能.md",
+      "assets": [
+        "BE-10"
+      ],
+      "failurePatterns": [
+        "FP-10"
+      ],
+      "deliverables": "不变量、幂等/事务/超时策略、错误模型、性能目标和测试。",
+      "appliesWhen": "有写入、并发、重试、外部依赖或资源/时延要求。",
+      "legacyId": "03.05",
+      "newAssets": []
+    },
+    {
+      "id": "04.06",
+      "domain": "04",
+      "title": "应用架构与技术栈决策",
+      "path": "04-后端/06-应用架构与技术栈决策.md",
+      "assets": [],
+      "newAssets": [
+        "BE-A01"
+      ],
+      "failurePatterns": [],
+      "deliverables": "逻辑模块图、部署拓扑、技术选型ADR、依赖/版本清单、风险与演进触发条件。",
+      "appliesWhen": "新建有后端的产品、明显架构瓶颈、重大集成/部署变更。",
+      "legacyId": null
+    },
+    {
+      "id": "04.07",
+      "domain": "04",
+      "title": "身份接入、会话与服务鉴权",
+      "path": "04-后端/07-身份接入与服务鉴权.md",
+      "assets": [],
+      "newAssets": [
+        "BE-A02"
+      ],
+      "failurePatterns": [],
+      "deliverables": "身份集成图、客户端/资源服务配置契约、主体映射、会话与退出流程、鉴权边界、失效SLA。",
+      "appliesWhen": "有账号、跨应用SSO、第三方调用或服务间受保护接口。",
+      "legacyId": null
+    },
+    {
+      "id": "04.08",
+      "domain": "04",
+      "title": "异步任务、调度与消息事件",
+      "path": "04-后端/08-异步调度与消息事件.md",
+      "assets": [],
+      "newAssets": [
+        "BE-A03"
+      ],
+      "failurePatterns": [],
+      "deliverables": "调度/消息选型ADR、状态和事件契约、重试与取消策略、幂等与恢复设计。",
+      "appliesWhen": "耗时任务、计划调度、事件通知、独立Worker或跨系统异步集成。",
+      "legacyId": null
+    },
+    {
+      "id": "04.09",
+      "domain": "04",
+      "title": "审批、流程编排与规则协作",
+      "path": "04-后端/09-审批流程与规则协作.md",
+      "assets": [],
+      "newAssets": [
+        "BE-A04"
+      ],
+      "failurePatterns": [],
+      "deliverables": "状态/流程图、角色动作表、流程版本与异常契约、引擎取舍。",
+      "appliesWhen": "多阶段审批、人工任务、跨部门流转或长期复杂流程。",
+      "legacyId": null
+    },
+    {
+      "id": "04.10",
+      "domain": "04",
+      "title": "查询、缓存、搜索与文件服务",
+      "path": "04-后端/10-查询缓存搜索与文件.md",
+      "assets": [],
+      "newAssets": [
+        "BE-A05"
+      ],
+      "failurePatterns": [],
+      "deliverables": "访问模式与性能基准、数据权威表、缓存/索引一致性契约、文件生命周期与授权。",
+      "appliesWhen": "大量查询、性能瓶颈、全文检索或文件/大对象管理。",
+      "legacyId": null
+    },
+    {
+      "id": "04.11",
+      "domain": "04",
+      "title": "商业权益、用量计量与结算对接",
+      "path": "04-后端/11-商业权益与用量.md",
+      "assets": [],
+      "newAssets": [
+        "BE-A06"
+      ],
+      "failurePatterns": [],
+      "deliverables": "套餐权益矩阵、计量事件契约、结算/支付适配边界、状态机及审计。",
+      "appliesWhen": "商业订阅、按量、配额、许可证、企业租户权益；免费内部工具不启用。",
+      "legacyId": null
+    },
+    {
+      "id": "05.01",
+      "domain": "05",
+      "title": "概念与逻辑模型",
+      "path": "05-数据与数据库/01-概念与逻辑模型.md",
+      "legacySource": "reference-v1.1/library/04-数据与数据库/01-概念与逻辑模型.md",
+      "assets": [
+        "DB-01",
+        "DB-02"
+      ],
+      "failurePatterns": [
+        "FP-11"
+      ],
+      "deliverables": "概念ER图、逻辑关系、字段/状态/单位字典、独立计算样例。",
+      "appliesWhen": "存在业务数据或对象关联；不一定有物理数据库。",
+      "legacyId": "04.01",
+      "newAssets": []
+    },
+    {
+      "id": "05.02",
+      "domain": "05",
+      "title": "数据库物理设计",
+      "path": "05-数据与数据库/02-数据库物理设计.md",
+      "legacySource": "reference-v1.1/library/04-数据与数据库/02-数据库物理设计.md",
+      "assets": [
+        "DB-03",
+        "DB-04"
+      ],
+      "failurePatterns": [
+        "FP-09",
+        "FP-10",
+        "FP-11"
+      ],
+      "deliverables": "存储选型依据、DDL/结构约束、索引和查询计划、迁移方式。",
+      "appliesWhen": "需要持久化且决定采用数据库时；无存储需求则不强制。",
+      "legacyId": "04.02",
+      "newAssets": []
+    },
+    {
+      "id": "05.03",
+      "domain": "05",
+      "title": "数据访问与一致性",
+      "path": "05-数据与数据库/03-数据访问与一致性.md",
+      "legacySource": "reference-v1.1/library/04-数据与数据库/03-数据访问与一致性.md",
+      "assets": [
+        "DB-05",
+        "DB-06"
+      ],
+      "failurePatterns": [
+        "FP-10"
+      ],
+      "deliverables": "事务/冲突契约、查询一致性、来源及版本追溯、交错测试。",
+      "appliesWhen": "共享读写、事务、跨模块数据或历史结果追溯。",
+      "legacyId": "04.03",
+      "newAssets": []
+    },
+    {
+      "id": "05.04",
+      "domain": "05",
+      "title": "数据生命周期与治理",
+      "path": "05-数据与数据库/04-数据生命周期与治理.md",
+      "legacySource": "reference-v1.1/library/04-数据与数据库/04-数据生命周期与治理.md",
+      "assets": [
+        "DB-07",
+        "DB-08"
+      ],
+      "failurePatterns": [],
+      "deliverables": "数据生命周期表、迁移脚本及回退、保留与恢复验证方案。",
+      "appliesWhen": "数据跨版本保存、长期保留、删除/归档或恢复时。",
+      "legacyId": "04.04",
+      "newAssets": []
+    },
+    {
+      "id": "05.05",
+      "domain": "05",
+      "title": "存储选型、迁移与数据可靠性",
+      "path": "05-数据与数据库/05-存储选型与迁移.md",
+      "assets": [],
+      "newAssets": [
+        "DB-A01"
+      ],
+      "failurePatterns": [],
+      "deliverables": "数据存储决策、DDL与迁移版本、性能基准、备份恢复及迁移计划。",
+      "appliesWhen": "跨会话数据存储、共享数据库、需要升级/恢复或大规模分析。",
+      "legacyId": null
+    },
+    {
+      "id": "06.01",
+      "domain": "06",
+      "title": "API 与契约",
+      "path": "06-集成与扩展/01-API与契约.md",
+      "legacySource": "reference-v1.1/library/05-集成与扩展/01-API与契约.md",
+      "assets": [
+        "ARC-06",
+        "CAP-11",
+        "INT-01"
+      ],
+      "failurePatterns": [
+        "FP-09",
+        "FP-12"
+      ],
+      "deliverables": "接口目录、参数/响应示例、兼容策略、错误/分页/鉴权规则。",
+      "appliesWhen": "有服务边界、对外API或模块间稳定调用。",
+      "legacyId": "05.01",
+      "newAssets": []
+    },
+    {
+      "id": "06.02",
+      "domain": "06",
+      "title": "数据连接器与插件",
+      "path": "06-集成与扩展/02-数据连接器与插件.md",
+      "legacySource": "reference-v1.1/library/05-集成与扩展/02-数据连接器与插件.md",
+      "assets": [
+        "CAP-01",
+        "CAP-12",
+        "INT-02",
+        "INT-03"
+      ],
+      "failurePatterns": [],
+      "deliverables": "适配器接口、能力/版本矩阵、权限及异常策略。",
+      "appliesWhen": "需要多个数据源/文件适配或扩展模块才启用。",
+      "legacyId": "05.02",
+      "newAssets": []
+    },
+    {
+      "id": "06.03",
+      "domain": "06",
+      "title": "模型与外部系统集成",
+      "path": "06-集成与扩展/03-模型与外部系统集成.md",
+      "legacySource": "reference-v1.1/library/05-集成与扩展/03-模型与外部系统集成.md",
+      "assets": [
+        "CAP-09",
+        "CAP-13",
+        "INT-04",
+        "INT-05"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-08"
+      ],
+      "deliverables": "外部契约、适配层、失败与降级策略、事件规则和验证方法。",
+      "appliesWhen": "调用外部系统、模型、Agent或异步事件。",
+      "legacyId": "05.03",
+      "newAssets": []
+    },
+    {
+      "id": "07.01",
+      "domain": "07",
+      "title": "认证与会话",
+      "path": "07-安全与权限/01-认证与会话.md",
+      "legacySource": "reference-v1.1/library/06-安全与权限/01-认证与会话.md",
+      "assets": [
+        "SEC-01"
+      ],
+      "failurePatterns": [],
+      "deliverables": "身份和会话契约、失效及恢复行为。",
+      "appliesWhen": "存在账号、多用户或受保护的系统入口。",
+      "legacyId": "06.01",
+      "newAssets": []
+    },
+    {
+      "id": "07.02",
+      "domain": "07",
+      "title": "角色授权与数据隔离",
+      "path": "07-安全与权限/02-角色授权与数据隔离.md",
+      "legacySource": "reference-v1.1/library/06-安全与权限/02-角色授权与数据隔离.md",
+      "assets": [
+        "CAP-10",
+        "SEC-02",
+        "SEC-07"
+      ],
+      "failurePatterns": [
+        "FP-12"
+      ],
+      "deliverables": "角色动作资源矩阵、可信授权位置、委托动作契约。",
+      "appliesWhen": "多人、多组织、资源授权或委托动作。",
+      "legacyId": "06.02",
+      "newAssets": []
+    },
+    {
+      "id": "07.03",
+      "domain": "07",
+      "title": "凭据与数据保护",
+      "path": "07-安全与权限/03-凭据与数据保护.md",
+      "legacySource": "reference-v1.1/library/06-安全与权限/03-凭据与数据保护.md",
+      "assets": [
+        "SEC-03",
+        "SEC-04"
+      ],
+      "failurePatterns": [],
+      "deliverables": "敏感数据清单、凭据生命周期、脱敏及隔离规则。",
+      "appliesWhen": "敏感数据、密钥、内部配置、隐私或多租户场景。",
+      "legacyId": "06.03",
+      "newAssets": []
+    },
+    {
+      "id": "07.04",
+      "domain": "07",
+      "title": "安全审计与防护",
+      "path": "07-安全与权限/04-安全审计与防护.md",
+      "legacySource": "reference-v1.1/library/06-安全与权限/04-安全审计与防护.md",
+      "assets": [
+        "CAP-14",
+        "SEC-05",
+        "SEC-06"
+      ],
+      "failurePatterns": [
+        "FP-12"
+      ],
+      "deliverables": "威胁/风险表、输入与依赖保护、审计及高影响操作规则。",
+      "appliesWhen": "有风险操作、外部输入、依赖、多人协作或生产运行。",
+      "legacyId": "06.04",
+      "newAssets": []
+    },
+    {
+      "id": "08.01",
+      "domain": "08",
+      "title": "项目工程结构",
+      "path": "08-工程与运维/01-项目工程结构.md",
+      "legacySource": "reference-v1.1/library/07-工程与运维/01-项目工程结构.md",
+      "assets": [
+        "ENG-01"
+      ],
+      "failurePatterns": [
+        "FP-07",
+        "FP-14"
+      ],
+      "deliverables": "代码边界、权威基线、变更影响、构建测试入口。",
+      "appliesWhen": "实际建立或修改代码项目。",
+      "legacyId": "07.01",
+      "newAssets": []
+    },
+    {
+      "id": "08.02",
+      "domain": "08",
+      "title": "环境、部署与升级",
+      "path": "08-工程与运维/02-环境、部署与升级.md",
+      "legacySource": "reference-v1.1/library/07-工程与运维/02-环境部署与升级.md",
+      "assets": [
+        "ARC-08",
+        "CAP-16",
+        "ENG-02",
+        "ENG-03"
+      ],
+      "failurePatterns": [
+        "FP-07",
+        "FP-14",
+        "FP-15"
+      ],
+      "deliverables": "环境矩阵、启动/构建/分发说明、版本指纹与回退方案。",
+      "appliesWhen": "需要构建、发布、分发、环境切换或升级。",
+      "legacyId": "07.02",
+      "newAssets": []
+    },
+    {
+      "id": "08.03",
+      "domain": "08",
+      "title": "运维监控与商业交付",
+      "path": "08-工程与运维/03-运维监控与商业交付.md",
+      "legacySource": "reference-v1.1/library/07-工程与运维/03-运维监控与商业交付.md",
+      "assets": [
+        "CAP-15",
+        "CAP-17",
+        "ENG-04",
+        "ENG-05"
+      ],
+      "failurePatterns": [],
+      "deliverables": "监控指标/日志/告警契约、运维及可选授权方案。",
+      "appliesWhen": "长期运行服务或存在明确的商业授权需求时。",
+      "legacyId": "07.03",
+      "newAssets": []
+    },
+    {
+      "id": "08.04",
+      "domain": "08",
+      "title": "成熟工程工具链与可观测性",
+      "path": "08-工程与运维/04-工程工具链与可观测性.md",
+      "assets": [],
+      "newAssets": [
+        "ENG-A01"
+      ],
+      "failurePatterns": [],
+      "deliverables": "工具链ADR、CI/CD流程、运行指标及SLO、版本/依赖清单、恢复和回滚方案。",
+      "appliesWhen": "有真实服务、持续交付、多模块集成或持续运营。",
+      "legacyId": null
+    },
+    {
+      "id": "09.01",
+      "domain": "09",
+      "title": "需求与设计验收",
+      "path": "09-质量与验收/01-需求与设计验收.md",
+      "legacySource": "reference-v1.1/library/08-质量与验收/01-需求设计验收.md",
+      "assets": [
+        "QA-01",
+        "QA-02",
+        "QA-03",
+        "QA-04",
+        "TEST-01"
+      ],
+      "failurePatterns": [
+        "FP-02",
+        "FP-06",
+        "FP-07",
+        "FP-13"
+      ],
+      "deliverables": "需求追溯矩阵、设计评审、独立测试预期及适用性记录。",
+      "appliesWhen": "所有研发任务；设计阶段不要求虚构运行结果。",
+      "legacyId": "08.01",
+      "newAssets": []
+    },
+    {
+      "id": "09.02",
+      "domain": "09",
+      "title": "功能与交互测试",
+      "path": "09-质量与验收/02-功能与交互测试.md",
+      "legacySource": "reference-v1.1/library/08-质量与验收/02-功能与交互测试.md",
+      "assets": [
+        "QA-05",
+        "QA-06",
+        "QA-07",
+        "QA-08",
+        "QA-09",
+        "QA-10",
+        "QA-11",
+        "QA-12",
+        "QA-13",
+        "QA-14",
+        "QA-15",
+        "QA-16",
+        "QA-17",
+        "QA-18",
+        "QA-19",
+        "QA-20",
+        "QA-21",
+        "QA-23",
+        "QA-24",
+        "QA-26",
+        "QA-27",
+        "QA-29",
+        "QA-30",
+        "QA-31",
+        "QA-32",
+        "QA-34",
+        "QA-35",
+        "QA-36",
+        "QA-39",
+        "TEST-02",
+        "TEST-03"
+      ],
+      "failurePatterns": [
+        "FP-01",
+        "FP-03",
+        "FP-04",
+        "FP-05",
+        "FP-06",
+        "FP-08",
+        "FP-09",
+        "FP-11",
+        "FP-12",
+        "FP-13"
+      ],
+      "deliverables": "场景测试矩阵、运行记录、截图/日志/实际结果、缺陷清单。",
+      "appliesWhen": "有功能实现；仅设计则输出待执行用例。",
+      "legacyId": "08.02",
+      "newAssets": []
+    },
+    {
+      "id": "09.03",
+      "domain": "09",
+      "title": "安全、数据与性能测试",
+      "path": "09-质量与验收/03-安全、数据与性能测试.md",
+      "legacySource": "reference-v1.1/library/08-质量与验收/03-安全数据与性能测试.md",
+      "assets": [
+        "QA-22",
+        "QA-25",
+        "QA-28",
+        "QA-33",
+        "QA-37",
+        "TEST-04"
+      ],
+      "failurePatterns": [
+        "FP-09",
+        "FP-10",
+        "FP-11",
+        "FP-12",
+        "FP-13"
+      ],
+      "deliverables": "专项测试数据、不变量断言、目标与实测对照、证据。",
+      "appliesWhen": "存在相应风险、数据处理、容量或可靠性目标时。",
+      "legacyId": "08.03",
+      "newAssets": []
+    },
+    {
+      "id": "09.04",
+      "domain": "09",
+      "title": "交付与回归门禁",
+      "path": "09-质量与验收/04-交付与回归门禁.md",
+      "legacySource": "reference-v1.1/library/08-质量与验收/04-交付与回归门禁.md",
+      "assets": [
+        "QA-38",
+        "QA-40",
+        "TEST-05"
+      ],
+      "failurePatterns": [
+        "FP-07",
+        "FP-14",
+        "FP-15"
+      ],
+      "deliverables": "回归矩阵、版本与交付清单、未验证项、发布结论。",
+      "appliesWhen": "既有产品变更或正式交付可使用成果。",
+      "legacyId": "08.04",
+      "newAssets": []
+    },
+    {
+      "id": "09.05",
+      "domain": "09",
+      "title": "价值验收与运营效果复核",
+      "path": "09-质量与验收/05-价值验收与运营复核.md",
+      "assets": [],
+      "newAssets": [
+        "QA-V01"
+      ],
+      "failurePatterns": [],
+      "deliverables": "价值验收报告、基线及实际指标、证据清单、改进/停止决策。",
+      "appliesWhen": "有商业/使用价值目标的试点、上线和重大迭代。",
+      "legacyId": null
+    }
+  ],
+  "newAssetCount": 17,
+  "originalAssetCount": 223
+}

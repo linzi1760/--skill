@@ -1,0 +1,4132 @@
+{
+  "modelVersion": "1.1.0",
+  "records": [
+    {
+      "id": "ARC-01",
+      "name": "应用外壳",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "ARC-02",
+      "name": "业务工作台",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "01",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/01-产品边界与功能架构.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "ARC-03",
+      "name": "权限空间",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "02",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/02-对象流程与角色.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "ARC-04",
+      "name": "系统管理空间",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "01",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "settings"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/01-产品边界与功能架构.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "ARC-05",
+      "name": "标准与执行分离",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "02",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/02-对象流程与角色.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "ARC-06",
+      "name": "对外能力",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "01",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "api"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/01-API与契约.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "ARC-07",
+      "name": "生命周期",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "02",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/02-对象流程与角色.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "ARC-08",
+      "name": "产品可交付",
+      "version": "3.0.0",
+      "domain": "07",
+      "module": "02",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "release"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/02-环境部署与升级.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-14"
+      ]
+    },
+    {
+      "id": "NAV-01",
+      "name": "一级目录为稳定能力域，名称短、语义明确",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-02",
+      "name": "二级目录为业务对象或实际任务",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-03",
+      "name": "同对象类型/阶段放页内 Tabs",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-04",
+      "name": "组级独立展开收回",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-05",
+      "name": "全局侧栏收缩后保留图标与浮出二级菜单（E09,E15）",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-06",
+      "name": "选中叶子高亮，祖先可辨识",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-07",
+      "name": "侧栏与主工作区独立滚动",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "NAV-08",
+      "name": "面包屑显示当前位置，层级可导航时才可点击",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "NAV-09",
+      "name": "权限决定菜单可见/可用，但不替代后端授权",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "NAV-10",
+      "name": "路由、菜单、面包屑由同一注册表生成（建议）",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-11",
+      "name": "多级复杂数据树放页内而非无限扩展左侧功能菜单",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "NAV-12",
+      "name": "同一功能单一主入口；跨模块只设跳转",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "导航规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "CAP-01",
+      "name": "多源资源接入",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "02",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "external"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/02-数据连接器与插件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-02",
+      "name": "资产目录",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "asset_domain"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/03-业务能力与产品装配.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-03",
+      "name": "标准框架",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/03-规则标准与策略.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-04",
+      "name": "规则配置",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/03-规则标准与策略.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-05",
+      "name": "参数策略",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/03-规则标准与策略.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-06",
+      "name": "任务管理",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "02",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/02-任务执行与状态机.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-07",
+      "name": "执行结果",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "02",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/02-任务执行与状态机.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-08",
+      "name": "结果修订",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "asset_domain"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/03-业务能力与产品装配.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-09",
+      "name": "模型管理",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "ai"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/03-模型与外部系统集成.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-10",
+      "name": "角色与用户",
+      "version": "2.0.0",
+      "domain": "06",
+      "module": "02",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/02-角色授权与数据隔离.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-11",
+      "name": "API与凭据",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "01",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "credential"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/01-API与契约.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-12",
+      "name": "插件管理",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "02",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "plugins"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/02-数据连接器与插件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-13",
+      "name": "外部系统配置",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "external"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/03-模型与外部系统集成.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-14",
+      "name": "安全管理",
+      "version": "2.0.0",
+      "domain": "06",
+      "module": "04",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/04-安全审计与防护.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-15",
+      "name": "性能监控",
+      "version": "2.0.0",
+      "domain": "07",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/03-运维监控与商业交付.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-16",
+      "name": "版本升级",
+      "version": "2.0.0",
+      "domain": "07",
+      "module": "02",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/02-环境部署与升级.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-17",
+      "name": "许可证",
+      "version": "2.0.0",
+      "domain": "07",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "license"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/03-运维监控与商业交付.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CAP-18",
+      "name": "知识库与安全知识",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "03",
+      "kind": "能力规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "asset_domain"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/03-业务能力与产品装配.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "COPY-01",
+      "name": "产品名",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-02",
+      "name": "一级模块",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-03",
+      "name": "二级页面",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-04",
+      "name": "Tabs",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "COPY-05",
+      "name": "弹窗/抽屉",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-06",
+      "name": "按钮",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-07",
+      "name": "表头",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04",
+        "FP-11"
+      ]
+    },
+    {
+      "id": "COPY-08",
+      "name": "状态",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-09",
+      "name": "解释",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-10",
+      "name": "风险提示",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-11",
+      "name": "空态",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "COPY-12",
+      "name": "业务标签",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-04",
+        "FP-11"
+      ]
+    },
+    {
+      "id": "LAY-01",
+      "name": "页面层级明确",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-06"
+      ]
+    },
+    {
+      "id": "LAY-02",
+      "name": "主区尽量占满可用宽度",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "LAY-03",
+      "name": "顶栏不随内容滚走（建议）",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "LAY-04",
+      "name": "筛选字段按可用宽度换行",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "LAY-05",
+      "name": "操作位置固定",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "LAY-06",
+      "name": "长表格滚动",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "LAY-07",
+      "name": "页脚可达",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "LAY-08",
+      "name": "树+工作区",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "LAY-09",
+      "name": "抽屉与弹窗",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "LAY-10",
+      "name": "响应式",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "PAT-01",
+      "name": "标准管理列表",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-02",
+      "name": "树+列表/卡片",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-03",
+      "name": "规则列表+树",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-04",
+      "name": "规则查看/编辑抽屉",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-05",
+      "name": "任务工作台",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-03",
+        "FP-06",
+        "FP-08"
+      ]
+    },
+    {
+      "id": "PAT-06",
+      "name": "问题整改列表",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "asset_domain"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-07",
+      "name": "简短编辑弹窗",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-08",
+      "name": "复杂详情抽屉",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-09",
+      "name": "分组设置页",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "settings"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-10",
+      "name": "用户/角色授权页",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-11",
+      "name": "接口/凭据管理",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "credential"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-12",
+      "name": "插件/版本管理页",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "plugins"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-13",
+      "name": "性能统计页",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-14",
+      "name": "许可证管理",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "license"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "PAT-15",
+      "name": "登录页",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "05",
+      "kind": "页面模板规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/05-页面模板.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-01",
+      "name": "AppShell",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "CMP-02",
+      "name": "SideNav",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-03",
+      "name": "Breadcrumb",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-04",
+      "name": "Tabs",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-05",
+      "name": "FilterBar",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-06",
+      "name": "ActionToolbar",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-07",
+      "name": "DataTable",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-08",
+      "name": "ColumnSettings",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-09",
+      "name": "Pagination",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-09"
+      ]
+    },
+    {
+      "id": "CMP-10",
+      "name": "ResourceTree",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-11",
+      "name": "AssetSummaryCard",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-12",
+      "name": "StatusIndicator",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-08"
+      ]
+    },
+    {
+      "id": "CMP-13",
+      "name": "ProgressIndicator",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui",
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-08"
+      ]
+    },
+    {
+      "id": "CMP-14",
+      "name": "ModalForm",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "CMP-15",
+      "name": "DetailDrawer",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "CMP-16",
+      "name": "RuleBuilder",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-17",
+      "name": "SettingsSection",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "settings"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-18",
+      "name": "FileImport",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "files"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-19",
+      "name": "ExportAction",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "files"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-20",
+      "name": "EmptyState",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-21",
+      "name": "Notification/Confirm",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "CMP-22",
+      "name": "CredentialField",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "credential"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-23",
+      "name": "MetricChart",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-24",
+      "name": "Audit/RunHistory",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-25",
+      "name": "UploadUpgrade",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "CMP-26",
+      "name": "IssueDiff",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "asset_domain"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-01",
+      "name": "对照需求和现有架构",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "01",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/01-需求设计验收.md",
+      "legacyDependsOn": [
+        "ARC-02"
+      ],
+      "failurePatterns": [
+        "FP-06",
+        "FP-13"
+      ]
+    },
+    {
+      "id": "QA-02",
+      "name": "一级/二级目录及Tabs层级明确",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "01",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/01-需求设计验收.md",
+      "legacyDependsOn": [
+        "NAV-01"
+      ],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "QA-03",
+      "name": "展开和收回一级目录，收缩侧栏后通过浮出菜单访问",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "01",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/01-需求设计验收.md",
+      "legacyDependsOn": [
+        "NAV-04"
+      ],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "QA-04",
+      "name": "通过链接、刷新、前进后退访问页面，路由、选中高亮、面包屑一致",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "01",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/01-需求设计验收.md",
+      "legacyDependsOn": [
+        "NAV-06"
+      ],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "QA-05",
+      "name": "长目录滚动不影响主内容",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "NAV-07",
+        "LAY-03"
+      ],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "QA-06",
+      "name": "页面标题、字段、动作与业务术语一致，无重复标题和非必要说明",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "COPY-01"
+      ],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "QA-07",
+      "name": "1280/1440/1920视口及125%缩放，关键信息/操作不被遮挡",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "LAY-10"
+      ],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "QA-08",
+      "name": "颜色、字体、间距、按钮样式统一",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "UI-01"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-09",
+      "name": "键盘可操作目录、筛选、列表、弹窗/抽屉",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-01"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-10",
+      "name": "常用筛选可查询，展开/收起不丢值，重置恢复默认，修改筛选回第一页",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-05"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-11",
+      "name": "排序/分页/总数正确，空列表与最后一页删除后页码合法",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench",
+        "structured_records"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-07"
+      ],
+      "failurePatterns": [
+        "FP-09"
+      ]
+    },
+    {
+      "id": "QA-12",
+      "name": "列设置支持选列、必选列、恢复默认，刷新后按设计保存偏好",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-08"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-13",
+      "name": "新增/编辑/删除/查看按对象状态及权限生效，真实数据变化可核实",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-01"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-14",
+      "name": "批量操作无选中禁用，范围清楚，跨页及部分失败可验证",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-06"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-15",
+      "name": "加载、空数据、查询无结果、无权限、网络错误等分别呈现",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-20"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-16",
+      "name": "表单必填、类型、上下限、重复提交、服务端失败、未保存离开均处理",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-14"
+      ],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "QA-17",
+      "name": "树搜索、展开、选择、计数与右工作区查询结果相符",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-02",
+        "CMP-10"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-18",
+      "name": "抽屉保留列表筛选/位置，长详情可滚动，查看态不能误修改",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-04"
+      ],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "QA-19",
+      "name": "规则AND/OR、操作符、优先级、冲突策略及样本测试符合业务口径",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-16"
+      ],
+      "failurePatterns": [
+        "FP-11"
+      ]
+    },
+    {
+      "id": "QA-20",
+      "name": "规则/标准/策略变更后，新旧任务绑定版本明确且结果可复现",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "ARC-05"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-21",
+      "name": "长任务排队、运行、成功、部分成功、失败、取消真实转换，进度与计数准确",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-05",
+        "CMP-13"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-08"
+      ]
+    },
+    {
+      "id": "QA-22",
+      "name": "重复提交、超时、服务重启、故障恢复、重试及并发限制符合设计",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "03",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/03-安全数据与性能测试.md",
+      "legacyDependsOn": [
+        "CAP-06"
+      ],
+      "failurePatterns": [
+        "FP-10"
+      ]
+    },
+    {
+      "id": "QA-23",
+      "name": "原值、问题、建议、人工修改、复核/发布和历史可追溯",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "asset_domain"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-06",
+        "CMP-26"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-24",
+      "name": "无授权用户直接访问路由/API/导出不能获取数据或执行操作",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "ARC-03",
+        "NAV-09"
+      ],
+      "failurePatterns": [
+        "FP-12"
+      ]
+    },
+    {
+      "id": "QA-25",
+      "name": "不同角色及资源范围数据隔离，授权变更后旧权限失效",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "03",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/03-安全数据与性能测试.md",
+      "legacyDependsOn": [
+        "CAP-10"
+      ],
+      "failurePatterns": [
+        "FP-12"
+      ]
+    },
+    {
+      "id": "QA-26",
+      "name": "敏感信息不出现在列表、URL、日志、示例包、导出和错误反馈",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "credential"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-22",
+        "CAP-11"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-27",
+      "name": "API契约、权限、输入校验、错误码、版本、限流及审计符合设计",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "api"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CAP-11"
+      ],
+      "failurePatterns": [
+        "FP-09"
+      ]
+    },
+    {
+      "id": "QA-28",
+      "name": "导入有格式校验、预览/错误报告及安全检查",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "03",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "files"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/03-安全数据与性能测试.md",
+      "legacyDependsOn": [
+        "CMP-18"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-29",
+      "name": "配置保存/生效/测试语义明确，非法值被拒绝，变更有记录与恢复方案",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "settings"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-09"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-30",
+      "name": "插件注册/上传验证兼容性、签名/来源、权限和错误处理，不破坏原插件",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "plugins"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CAP-12"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-31",
+      "name": "外部系统连接超时、认证失败、错误地址等有清晰反馈，不泄漏秘密",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "external"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CAP-13"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-32",
+      "name": "CPU/内存/业务指标真实采样，时间、单位、无数据与零值可区分",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-13"
+      ],
+      "failurePatterns": [
+        "FP-08"
+      ]
+    },
+    {
+      "id": "QA-33",
+      "name": "升级预检查、备份、版本、失败恢复、健康检查，成功不等于仅上传完成",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "03",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "release",
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/03-安全数据与性能测试.md",
+      "legacyDependsOn": [
+        "PAT-12",
+        "CMP-25"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-34",
+      "name": "许可证功能如启用，授权范围、有效期及异常处理真实符合合同",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "license"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-14"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-35",
+      "name": "登录、退出、会话失效及身份隔离验证（需认证产品）",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "PAT-15"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-36",
+      "name": "关键操作具备可查询审计记录，敏感数据被过滤",
+      "version": "2.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "CMP-24"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "QA-37",
+      "name": "使用真实或可控合成测试数据覆盖正常、边界、异常与性能基线",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "03",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "structured_records"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/03-安全数据与性能测试.md",
+      "legacyDependsOn": [
+        "ARC-07"
+      ],
+      "failurePatterns": [
+        "FP-11",
+        "FP-13"
+      ]
+    },
+    {
+      "id": "QA-38",
+      "name": "对比变更前后，原有功能、布局和配色未被非必要改变",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "04",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "change"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/04-交付与回归门禁.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-07",
+        "FP-15"
+      ]
+    },
+    {
+      "id": "QA-39",
+      "name": "检查对标样例的优势是否被实现且缺陷未复制",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "benchmark"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-13"
+      ]
+    },
+    {
+      "id": "QA-40",
+      "name": "交付记录包含版本、文件、测试证据、未解决项、部署/回退说明",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "04",
+      "kind": "验收规则",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "release"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/04-交付与回归门禁.md",
+      "legacyDependsOn": [],
+      "failurePatterns": [
+        "FP-07",
+        "FP-14",
+        "FP-15"
+      ]
+    },
+    {
+      "id": "PD-01",
+      "name": "产品边界与功能地图",
+      "version": "3.0.0",
+      "domain": "01",
+      "module": "01",
+      "kind": "设计模板",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/01-产品边界与功能架构.md",
+      "legacyDependsOn": [
+        "ARC-02"
+      ],
+      "failurePatterns": [
+        "FP-02",
+        "FP-06"
+      ]
+    },
+    {
+      "id": "PD-02",
+      "name": "业务空间与管理空间",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "01",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation",
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/01-产品边界与功能架构.md",
+      "legacyDependsOn": [
+        "ARC-02",
+        "ARC-03",
+        "ARC-04"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "PD-03",
+      "name": "角色—任务—状态—结果矩阵",
+      "version": "3.0.0",
+      "domain": "01",
+      "module": "02",
+      "kind": "设计模板",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/02-对象流程与角色.md",
+      "legacyDependsOn": [
+        "ARC-07",
+        "CAP-10"
+      ],
+      "failurePatterns": [
+        "FP-06",
+        "FP-12"
+      ]
+    },
+    {
+      "id": "PD-04",
+      "name": "业务对象与术语表",
+      "version": "3.0.0",
+      "domain": "01",
+      "module": "02",
+      "kind": "设计模板",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/02-对象流程与角色.md",
+      "legacyDependsOn": [
+        "COPY-12"
+      ],
+      "failurePatterns": [
+        "FP-02",
+        "FP-11"
+      ]
+    },
+    {
+      "id": "PD-05",
+      "name": "产品装配清单与能力档位",
+      "version": "2.0.0",
+      "domain": "01",
+      "module": "03",
+      "kind": "设计模板",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/03-业务能力与产品装配.md",
+      "legacyDependsOn": [
+        "PD-01"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "FE-L01",
+      "name": "页面区域与滚动归属",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [
+        "LAY-01",
+        "LAY-03",
+        "CMP-01"
+      ],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "FE-L02",
+      "name": "分栏工作区及可调尺寸",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "01",
+      "kind": "布局规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/01-应用外壳与布局.md",
+      "legacyDependsOn": [
+        "LAY-08",
+        "CMP-10"
+      ],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "FE-N01",
+      "name": "导航注册表契约",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "02",
+      "kind": "数据契约",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "web_workbench"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/02-菜单目录与导航.md",
+      "legacyDependsOn": [
+        "NAV-10",
+        "CMP-02"
+      ],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "FE-V01",
+      "name": "主题变量与多产品映射",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [
+        "UI-01",
+        "UI-04",
+        "UI-05"
+      ],
+      "failurePatterns": [
+        "FP-04",
+        "FP-07"
+      ]
+    },
+    {
+      "id": "FE-V02",
+      "name": "尺寸密度与图标规则",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [
+        "UI-09",
+        "UI-10",
+        "UI-11",
+        "UI-12"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "FE-T01",
+      "name": "标题层级与信息密度",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "文案排版规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [
+        "COPY-02",
+        "COPY-05",
+        "LAY-01"
+      ],
+      "failurePatterns": [
+        "FP-04"
+      ]
+    },
+    {
+      "id": "FE-T02",
+      "name": "长文本、数字、时间与单位",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "04",
+      "kind": "排版规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/04-标题文案与排版.md",
+      "legacyDependsOn": [
+        "CMP-07",
+        "CMP-26"
+      ],
+      "failurePatterns": [
+        "FP-11"
+      ]
+    },
+    {
+      "id": "FE-C01",
+      "name": "基础表单控件组",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [
+        "CMP-14",
+        "CMP-17"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "FE-C02",
+      "name": "更多操作与浮层",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "06",
+      "kind": "组件规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/06-基础与业务组件.md",
+      "legacyDependsOn": [
+        "CMP-02",
+        "CMP-06"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "FE-I01",
+      "name": "一级目录展开收回",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "NAV-04",
+        "CMP-02"
+      ],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "FE-I02",
+      "name": "全局侧栏收缩还原",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "NAV-05",
+        "CMP-02",
+        "FE-N01"
+      ],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "FE-I03",
+      "name": "资源树节点展开与范围选择",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-10",
+        "FE-L02"
+      ],
+      "failurePatterns": [
+        "FP-02"
+      ]
+    },
+    {
+      "id": "FE-I04",
+      "name": "筛选区域展开收起",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-05"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "FE-I05",
+      "name": "页面模块、卡片及编辑区域收回",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-11"
+      ],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "FE-I06",
+      "name": "弹窗打开提交关闭",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-14",
+        "FE-C01"
+      ],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "FE-I07",
+      "name": "抽屉详情及编辑",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-15",
+        "FE-L01"
+      ],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "FE-I08",
+      "name": "浮层选型与层级管理",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "FE-C02",
+        "FE-I06",
+        "FE-I07"
+      ],
+      "failurePatterns": [
+        "FP-05"
+      ]
+    },
+    {
+      "id": "FE-I09",
+      "name": "查询、排序、分页与列偏好",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-07",
+        "CMP-08",
+        "CMP-09"
+      ],
+      "failurePatterns": [
+        "FP-09"
+      ]
+    },
+    {
+      "id": "FE-I10",
+      "name": "选择、批量操作与确认",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-06",
+        "CMP-07",
+        "CMP-21"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "FE-I11",
+      "name": "加载空态错误与反馈",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "CMP-12",
+        "CMP-13",
+        "CMP-20",
+        "CMP-21"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-05",
+        "FP-08"
+      ]
+    },
+    {
+      "id": "FE-I12",
+      "name": "表单查看编辑及脏状态",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "FE-C01",
+        "FE-I06",
+        "FE-I07"
+      ],
+      "failurePatterns": [
+        "FP-05",
+        "FP-10"
+      ]
+    },
+    {
+      "id": "FE-E01",
+      "name": "前端模块与状态管理边界",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "08",
+      "kind": "工程规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/08-前端工程与可访问性.md",
+      "legacyDependsOn": [
+        "CMP-01",
+        "FE-N01"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-06",
+        "FP-07"
+      ]
+    },
+    {
+      "id": "FE-E02",
+      "name": "前端响应式与可访问性",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "08",
+      "kind": "质量规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/08-前端工程与可访问性.md",
+      "legacyDependsOn": [
+        "LAY-10",
+        "FE-V02"
+      ],
+      "failurePatterns": [
+        "FP-01"
+      ]
+    },
+    {
+      "id": "BE-01",
+      "name": "模块化服务边界",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "01",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "api"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/01-服务边界与通用CRUD.md",
+      "legacyDependsOn": [
+        "PD-01"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "BE-02",
+      "name": "通用列表与CRUD契约",
+      "version": "3.0.0",
+      "domain": "03",
+      "module": "01",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "structured_records",
+        "api"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/01-服务边界与通用CRUD.md",
+      "legacyDependsOn": [
+        "CMP-07"
+      ],
+      "failurePatterns": [
+        "FP-09"
+      ]
+    },
+    {
+      "id": "BE-03",
+      "name": "任务定义与运行实例",
+      "version": "3.0.0",
+      "domain": "03",
+      "module": "02",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/02-任务执行与状态机.md",
+      "legacyDependsOn": [
+        "CAP-06",
+        "CAP-07"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-08"
+      ]
+    },
+    {
+      "id": "BE-04",
+      "name": "调度、进度、失败与重试",
+      "version": "3.0.0",
+      "domain": "03",
+      "module": "02",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/02-任务执行与状态机.md",
+      "legacyDependsOn": [
+        "BE-03"
+      ],
+      "failurePatterns": [
+        "FP-08"
+      ]
+    },
+    {
+      "id": "BE-05",
+      "name": "规则解释器及版本",
+      "version": "3.0.0",
+      "domain": "03",
+      "module": "03",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/03-规则标准与策略.md",
+      "legacyDependsOn": [
+        "CAP-04",
+        "CMP-16"
+      ],
+      "failurePatterns": [
+        "FP-11"
+      ]
+    },
+    {
+      "id": "BE-06",
+      "name": "标准与策略生命周期",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "03",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "rules"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/03-规则标准与策略.md",
+      "legacyDependsOn": [
+        "CAP-03",
+        "CAP-05"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "BE-07",
+      "name": "配置管理与生效",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "04",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "settings"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/04-公共服务与配置.md",
+      "legacyDependsOn": [
+        "CMP-17"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "BE-08",
+      "name": "批量导入导出与文件服务",
+      "version": "2.0.0",
+      "domain": "03",
+      "module": "04",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "files"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/04-公共服务与配置.md",
+      "legacyDependsOn": [
+        "CMP-18",
+        "CMP-19"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "BE-09",
+      "name": "通知、字典与审计接入",
+      "version": "3.0.0",
+      "domain": "03",
+      "module": "04",
+      "kind": "服务规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "settings"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/04-公共服务与配置.md",
+      "legacyDependsOn": [
+        "CMP-12",
+        "CMP-21",
+        "CMP-24"
+      ],
+      "failurePatterns": [
+        "FP-08"
+      ]
+    },
+    {
+      "id": "BE-10",
+      "name": "幂等、并发、错误模型与事务",
+      "version": "3.0.0",
+      "domain": "03",
+      "module": "05",
+      "kind": "工程规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "task_runtime",
+        "persistence",
+        "api"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/03-后端/05-可靠性与性能.md",
+      "legacyDependsOn": [
+        "BE-01"
+      ],
+      "failurePatterns": [
+        "FP-10"
+      ]
+    },
+    {
+      "id": "DB-01",
+      "name": "通用对象关系模型",
+      "version": "3.0.0",
+      "domain": "04",
+      "module": "01",
+      "kind": "数据模型规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "structured_records",
+        "persistence"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/01-概念与逻辑模型.md",
+      "legacyDependsOn": [
+        "PD-04",
+        "BE-03"
+      ],
+      "failurePatterns": [
+        "FP-11"
+      ]
+    },
+    {
+      "id": "DB-02",
+      "name": "数据字典与字段契约",
+      "version": "3.0.0",
+      "domain": "04",
+      "module": "01",
+      "kind": "数据规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "structured_records"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/01-概念与逻辑模型.md",
+      "legacyDependsOn": [
+        "PD-04"
+      ],
+      "failurePatterns": [
+        "FP-11"
+      ]
+    },
+    {
+      "id": "DB-03",
+      "name": "物理表结构及约束",
+      "version": "3.0.0",
+      "domain": "04",
+      "module": "02",
+      "kind": "数据库规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "structured_records",
+        "persistence"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/02-数据库物理设计.md",
+      "legacyDependsOn": [
+        "DB-01",
+        "DB-02"
+      ],
+      "failurePatterns": [
+        "FP-10",
+        "FP-11"
+      ]
+    },
+    {
+      "id": "DB-04",
+      "name": "索引与查询计划",
+      "version": "3.0.0",
+      "domain": "04",
+      "module": "02",
+      "kind": "数据库规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "structured_records"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/02-数据库物理设计.md",
+      "legacyDependsOn": [
+        "DB-03",
+        "BE-02"
+      ],
+      "failurePatterns": [
+        "FP-09"
+      ]
+    },
+    {
+      "id": "DB-05",
+      "name": "数据访问与事务一致性",
+      "version": "3.0.0",
+      "domain": "04",
+      "module": "03",
+      "kind": "数据库规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "structured_records",
+        "persistence"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/03-数据访问与一致性.md",
+      "legacyDependsOn": [
+        "DB-03",
+        "BE-10"
+      ],
+      "failurePatterns": [
+        "FP-10"
+      ]
+    },
+    {
+      "id": "DB-06",
+      "name": "快照、血缘和结果追溯",
+      "version": "3.0.0",
+      "domain": "04",
+      "module": "03",
+      "kind": "数据模型规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "asset_domain",
+        "persistence"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/03-数据访问与一致性.md",
+      "legacyDependsOn": [
+        "DB-01",
+        "BE-06"
+      ],
+      "failurePatterns": [
+        "FP-10"
+      ]
+    },
+    {
+      "id": "DB-07",
+      "name": "迁移、备份与恢复",
+      "version": "2.0.0",
+      "domain": "04",
+      "module": "04",
+      "kind": "工程规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "persistence"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/04-数据生命周期与治理.md",
+      "legacyDependsOn": [
+        "DB-03"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "DB-08",
+      "name": "数据保留、归档与删除",
+      "version": "2.0.0",
+      "domain": "04",
+      "module": "04",
+      "kind": "数据规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "persistence"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/04-数据与数据库/04-数据生命周期与治理.md",
+      "legacyDependsOn": [
+        "DB-02",
+        "DB-06"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "INT-01",
+      "name": "接口契约与版本管理",
+      "version": "3.0.0",
+      "domain": "05",
+      "module": "01",
+      "kind": "接口规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "api"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/01-API与契约.md",
+      "legacyDependsOn": [
+        "ARC-06",
+        "BE-10"
+      ],
+      "failurePatterns": [
+        "FP-09",
+        "FP-12"
+      ]
+    },
+    {
+      "id": "INT-02",
+      "name": "统一连接器接口",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "02",
+      "kind": "接口规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "external"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/02-数据连接器与插件.md",
+      "legacyDependsOn": [
+        "CAP-01",
+        "CAP-12"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "INT-03",
+      "name": "插件注册与兼容",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "02",
+      "kind": "架构规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "plugins"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/02-数据连接器与插件.md",
+      "legacyDependsOn": [
+        "INT-02"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "INT-04",
+      "name": "外部模型与AI网关",
+      "version": "2.0.0",
+      "domain": "05",
+      "module": "03",
+      "kind": "接口规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "ai"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/03-模型与外部系统集成.md",
+      "legacyDependsOn": [
+        "CAP-09",
+        "CAP-13"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "INT-05",
+      "name": "外部系统联动及事件契约",
+      "version": "3.0.0",
+      "domain": "05",
+      "module": "03",
+      "kind": "接口规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "external"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/05-集成与扩展/03-模型与外部系统集成.md",
+      "legacyDependsOn": [
+        "CAP-13",
+        "INT-01"
+      ],
+      "failurePatterns": [
+        "FP-03",
+        "FP-08"
+      ]
+    },
+    {
+      "id": "SEC-01",
+      "name": "认证、会话和账号状态",
+      "version": "2.0.0",
+      "domain": "06",
+      "module": "01",
+      "kind": "安全规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/01-认证与会话.md",
+      "legacyDependsOn": [
+        "CAP-14"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "SEC-02",
+      "name": "RBAC与资源范围授权",
+      "version": "3.0.0",
+      "domain": "06",
+      "module": "02",
+      "kind": "安全规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/02-角色授权与数据隔离.md",
+      "legacyDependsOn": [
+        "ARC-03",
+        "CAP-10"
+      ],
+      "failurePatterns": [
+        "FP-12"
+      ]
+    },
+    {
+      "id": "SEC-03",
+      "name": "凭据生命周期与脱敏",
+      "version": "2.0.0",
+      "domain": "06",
+      "module": "03",
+      "kind": "安全规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "credential"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/03-凭据与数据保护.md",
+      "legacyDependsOn": [
+        "CMP-22"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "SEC-04",
+      "name": "数据保护与租户隔离",
+      "version": "2.0.0",
+      "domain": "06",
+      "module": "03",
+      "kind": "安全规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/03-凭据与数据保护.md",
+      "legacyDependsOn": [
+        "SEC-02",
+        "DB-05"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "SEC-05",
+      "name": "安全审计与风险操作",
+      "version": "3.0.0",
+      "domain": "06",
+      "module": "04",
+      "kind": "安全规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "access"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/04-安全审计与防护.md",
+      "legacyDependsOn": [
+        "BE-09",
+        "SEC-02"
+      ],
+      "failurePatterns": [
+        "FP-12"
+      ]
+    },
+    {
+      "id": "SEC-06",
+      "name": "应用输入与供应链防护",
+      "version": "2.0.0",
+      "domain": "06",
+      "module": "04",
+      "kind": "安全规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "security"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/04-安全审计与防护.md",
+      "legacyDependsOn": [
+        "BE-08",
+        "INT-03"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "ENG-01",
+      "name": "工程脚手架与代码边界",
+      "version": "3.0.0",
+      "domain": "07",
+      "module": "01",
+      "kind": "工程规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "release"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/01-项目工程结构.md",
+      "legacyDependsOn": [
+        "FE-E01",
+        "BE-01"
+      ],
+      "failurePatterns": [
+        "FP-07",
+        "FP-14"
+      ]
+    },
+    {
+      "id": "ENG-02",
+      "name": "环境与可复现部署",
+      "version": "3.0.0",
+      "domain": "07",
+      "module": "02",
+      "kind": "工程规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "release"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/02-环境部署与升级.md",
+      "legacyDependsOn": [
+        "ENG-01",
+        "DB-07"
+      ],
+      "failurePatterns": [
+        "FP-07",
+        "FP-14",
+        "FP-15"
+      ]
+    },
+    {
+      "id": "ENG-03",
+      "name": "升级及回退流程",
+      "version": "3.0.0",
+      "domain": "07",
+      "module": "02",
+      "kind": "工程规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "release"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/02-环境部署与升级.md",
+      "legacyDependsOn": [
+        "CAP-16",
+        "DB-07",
+        "ENG-02"
+      ],
+      "failurePatterns": [
+        "FP-14"
+      ]
+    },
+    {
+      "id": "ENG-04",
+      "name": "监控、日志和健康检查",
+      "version": "2.0.0",
+      "domain": "07",
+      "module": "03",
+      "kind": "运维规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "production_ops"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/03-运维监控与商业交付.md",
+      "legacyDependsOn": [
+        "CAP-15",
+        "BE-04"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "ENG-05",
+      "name": "许可证及交付档位",
+      "version": "2.0.0",
+      "domain": "07",
+      "module": "03",
+      "kind": "运维规格",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "license"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/07-工程与运维/03-运维监控与商业交付.md",
+      "legacyDependsOn": [
+        "CAP-17"
+      ],
+      "failurePatterns": []
+    },
+    {
+      "id": "TEST-01",
+      "name": "资产适配与需求追溯矩阵",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "01",
+      "kind": "验收模板",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/01-需求设计验收.md",
+      "legacyDependsOn": [
+        "PD-05"
+      ],
+      "failurePatterns": [
+        "FP-06",
+        "FP-07",
+        "FP-13"
+      ]
+    },
+    {
+      "id": "TEST-02",
+      "name": "交互状态测试套件",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "测试规格",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "FE-I01",
+        "FE-I02",
+        "FE-I04",
+        "FE-I06",
+        "FE-I07",
+        "FE-I09"
+      ],
+      "failurePatterns": [
+        "FP-01",
+        "FP-03",
+        "FP-05",
+        "FP-06",
+        "FP-13"
+      ]
+    },
+    {
+      "id": "TEST-03",
+      "name": "真实业务闭环测试",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "02",
+      "kind": "测试规格",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "task_runtime"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/02-功能与交互测试.md",
+      "legacyDependsOn": [
+        "BE-02",
+        "BE-03",
+        "BE-05",
+        "DB-06"
+      ],
+      "failurePatterns": [
+        "FP-08",
+        "FP-13"
+      ]
+    },
+    {
+      "id": "TEST-04",
+      "name": "数据、安全和容量验证",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "03",
+      "kind": "测试规格",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "structured_records",
+        "persistence"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/03-安全数据与性能测试.md",
+      "legacyDependsOn": [
+        "DB-04",
+        "DB-05",
+        "DB-07",
+        "SEC-02",
+        "SEC-03"
+      ],
+      "failurePatterns": [
+        "FP-09",
+        "FP-10",
+        "FP-11",
+        "FP-12",
+        "FP-13"
+      ]
+    },
+    {
+      "id": "TEST-05",
+      "name": "版本发布与成熟度门禁",
+      "version": "3.0.0",
+      "domain": "08",
+      "module": "04",
+      "kind": "验收规范",
+      "reuseType": "conditional_quality_rule",
+      "packs": [
+        "release"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/08-质量与验收/04-交付与回归门禁.md",
+      "legacyDependsOn": [
+        "ENG-02",
+        "TEST-01"
+      ],
+      "failurePatterns": [
+        "FP-07",
+        "FP-14",
+        "FP-15"
+      ]
+    },
+    {
+      "id": "UI-01",
+      "name": "header",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-02",
+      "name": "surface",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-03",
+      "name": "canvas",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-04",
+      "name": "primary",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-05",
+      "name": "selected",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-06",
+      "name": "tableHead",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-07",
+      "name": "text/muted/border",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-08",
+      "name": "status",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-09",
+      "name": "font",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-10",
+      "name": "spacing",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-11",
+      "name": "dimensions",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "UI-12",
+      "name": "radius",
+      "version": "2.0.0",
+      "domain": "02",
+      "module": "03",
+      "kind": "设计变量",
+      "reuseType": "reference_parameter",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/03-视觉设计变量.md",
+      "legacyDependsOn": [],
+      "failurePatterns": []
+    },
+    {
+      "id": "FE-I13",
+      "name": "统一业务动作与跨区域联动",
+      "version": "3.0.0",
+      "domain": "02",
+      "module": "07",
+      "kind": "交互规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "visual_ui"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/02-前端/07-交互行为与状态.md",
+      "legacyDependsOn": [
+        "FE-E01",
+        "FE-I11",
+        "BE-03",
+        "INT-05"
+      ],
+      "failurePatterns": [
+        "FP-03"
+      ]
+    },
+    {
+      "id": "PD-06",
+      "name": "使用场景—页面—状态契约",
+      "version": "3.0.0",
+      "domain": "01",
+      "module": "02",
+      "kind": "设计模板",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "foundation"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/01-产品与业务设计/02-对象流程与角色.md",
+      "legacyDependsOn": [
+        "PD-01",
+        "PD-03"
+      ],
+      "failurePatterns": [
+        "FP-06"
+      ]
+    },
+    {
+      "id": "SEC-07",
+      "name": "委托动作授权范围与执行复验",
+      "version": "3.0.0",
+      "domain": "06",
+      "module": "02",
+      "kind": "安全规范",
+      "reuseType": "conditional_template_or_spec",
+      "packs": [
+        "ai"
+      ],
+      "maturity": "L1-规范/规格",
+      "source": "library/06-安全与权限/02-角色授权与数据隔离.md",
+      "legacyDependsOn": [
+        "SEC-02",
+        "SEC-05",
+        "INT-01"
+      ],
+      "failurePatterns": [
+        "FP-12"
+      ]
+    }
+  ],
+  "notes": "完整223项映射，原始规格与编号保留在library；仅作为检索索引，不表示所有项均适用于所有产品。"
+}

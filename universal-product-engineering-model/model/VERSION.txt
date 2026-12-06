@@ -1,0 +1,6 @@
+UPEM 1.4
+Base: V1.3 frozen archive
+V1.3 SHA256: 73299a5d119701733306b415fd1ea3d0d2883992a2d518c3cac6629d3a7bf4d7
+Generated: 2026-12-06
+Modules: 67
+Historical source records: 16

@@ -1,0 +1,43 @@
+name: UPEM Quality Gates
+
+on:
+  push:
+    paths:
+      - 'universal-product-engineering-model/**'
+      - '.github/workflows/upem-model.yml'
+  pull_request:
+    paths:
+      - 'universal-product-engineering-model/**'
+      - '.github/workflows/upem-model.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate model, Skill and public package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test model
+        run: python -m unittest discover -s universal-product-engineering-model/model/tests -v
+
+      - name: Validate model structure
+        run: python universal-product-engineering-model/model/tools/validate_model.py
+
+      - name: Test Skill and installers
+        run: python -m unittest discover -s universal-product-engineering-model/skills/universal-product-development-guard/tests -v
+
+      - name: Check public release scope and links
+        run: python universal-product-engineering-model/scripts/check_public_release.py
+
+      - name: Check whitespace errors
+        run: git diff --check
