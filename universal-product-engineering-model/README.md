@@ -8,6 +8,8 @@
 
 [![UPEM Quality](https://github.com/linzi1760/--skill/actions/workflows/upem-model.yml/badge.svg)](https://github.com/linzi1760/--skill/actions/workflows/upem-model.yml)
 
+[正式版本发布：UPEM v1.0.0](https://github.com/linzi1760/--skill/releases/tag/v1.0.0) · [下载源码 ZIP](https://github.com/linzi1760/--skill/archive/refs/tags/v1.0.0.zip)
+
 ## 它解决什么问题
 
 AI 可以快速生成代码，但真实产品研发还需要判断是否值得做、理解业务、选择合适架构、保护既有功能，并证明最终交付确实可用。UPEM 将这些工作组织成可复用的研发模型与执行约束。

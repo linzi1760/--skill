@@ -1,0 +1,61 @@
+name: Publish UPEM Release
+
+on:
+  create:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: ${{ github.event.ref_type == 'branch' && startsWith(github.event.ref, 'release/upem-v') && github.event.sender.login == github.repository_owner }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Validate release version and notes
+        id: release
+        shell: bash
+        env:
+          RELEASE_BRANCH: ${{ github.event.ref }}
+        run: |
+          version="${RELEASE_BRANCH#release/upem-v}"
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Invalid release branch: $RELEASE_BRANCH"
+            exit 1
+          fi
+          tag="v$version"
+          notes="universal-product-engineering-model/docs/releases/$tag.md"
+          if [[ ! -f "$notes" ]]; then
+            echo "Missing release notes: $notes"
+            exit 1
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "notes=$notes" >> "$GITHUB_OUTPUT"
+
+      - name: Create version tag and GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag }}
+          NOTES_FILE: ${{ steps.release.outputs.notes }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; refusing to overwrite it."
+            exit 1
+          fi
+          gh release create "$TAG" \
+            --target main \
+            --title "UPEM $TAG — 通用产品研发模型与约束 Skill" \
+            --notes-file "$NOTES_FILE"
+
+      - name: Remove the temporary release trigger branch
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_BRANCH: ${{ github.event.ref }}
+        run: |
+          gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$RELEASE_BRANCH"
