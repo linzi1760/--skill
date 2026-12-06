@@ -8,7 +8,7 @@
 
 [![UPEM Quality](https://github.com/linzi1760/--skill/actions/workflows/upem-model.yml/badge.svg)](https://github.com/linzi1760/--skill/actions/workflows/upem-model.yml)
 
-[正式版本发布：UPEM v1.0.0](https://github.com/linzi1760/--skill/releases/tag/v1.0.0) · [下载源码 ZIP](https://github.com/linzi1760/--skill/archive/refs/tags/v1.0.0.zip)
+[正式版本发布：UPEM v1.0.0](https://github.com/linzi1760/--skill/releases/tag/v1.0.0) · [下载独立项目包 ZIP](https://github.com/linzi1760/--skill/releases/download/v1.0.0/Universal-Product-Engineering-Model-v1.0.0.zip) · [SHA-256 校验文件](https://github.com/linzi1760/--skill/releases/download/v1.0.0/Universal-Product-Engineering-Model-v1.0.0.zip.sha256)
 
 ## 它解决什么问题
 
