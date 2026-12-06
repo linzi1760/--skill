@@ -16,6 +16,8 @@ permissions:
 
 jobs:
   validate:
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
     name: Validate model, Skill and public package
     runs-on: ubuntu-latest
     steps:
