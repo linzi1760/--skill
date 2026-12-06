@@ -1,0 +1,59 @@
+name: Package UPEM Release Asset
+
+on:
+  create:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    if: ${{ github.event.ref_type == 'branch' && startsWith(github.event.ref, 'release-assets/upem-v') && github.event.sender.login == github.repository_owner }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate release version
+        id: release
+        shell: bash
+        env:
+          RELEASE_BRANCH: ${{ github.event.ref }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${RELEASE_BRANCH#release-assets/upem-v}"
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Invalid release branch: $RELEASE_BRANCH"
+            exit 1
+          fi
+          tag="v$version"
+          gh release view "$tag" >/dev/null
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the released version
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.release.outputs.tag }}
+
+      - name: Package the UPEM subproject
+        shell: bash
+        env:
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          archive="Universal-Product-Engineering-Model-${TAG}.zip"
+          zip -qr "$archive" universal-product-engineering-model \\
+            -x '*/__pycache__/*' '*.pyc' '*/.DS_Store'
+          sha256sum "$archive" > "$archive.sha256"
+          echo "archive=$archive" >> "$GITHUB_ENV"
+
+      - name: Upload release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          gh release upload "$TAG" "$archive" "$archive.sha256"
+
+      - name: Remove the temporary packaging trigger branch
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_BRANCH: ${{ github.event.ref }}
+        run: |
+          gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$RELEASE_BRANCH"
